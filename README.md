@@ -10,7 +10,7 @@ docker compose up --build
 
 Open <http://localhost:8080> in Chrome or Edge on the computer connected to the radio. Docker serves the app. The browser handles the USB connection.
 
-WebDeck has been tested in Chrome on Linux and macOS. Automated Chrome tests also cover the Windows CAT connection flow with a simulated serial port.
+Tested in Chrome on Windows, Linux, and macOS.
 
 For access from another computer, serve WebDeck through an HTTPS reverse proxy. The default Compose configuration exposes port 8080 only on the Docker host's loopback interface.
 
