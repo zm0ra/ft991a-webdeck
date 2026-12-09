@@ -1,0 +1,182 @@
+/* ===========================================================================
+   FT-991A WebControl - base reset & app defaults
+   Imported last in styles.css so it can reference tokens.
+   =========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--surface-app);
+  color: var(--text-primary);
+  font: var(--type-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Tabular figures everywhere a number lives by default. font-feature-settings
+   "zero" 1 requests the slashed/dotted-zero glyph so a callsign, locator, or
+   frequency digit "0" is never mistaken for the letter "O" at a glance. Note:
+   JetBrains Mono (--font-mono) already draws a dotted zero by default and
+   does not register the standard "zero" OpenType tag (its alternate-zero
+   forms live behind stylistic sets instead) - this declaration is a no-op on
+   JetBrains Mono today but takes effect on the mono fallback stack
+   (ui-monospace / SF Mono / Menlo), which do support it. */
+.t-mono,
+[data-numeric] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "zero" 1;
+  letter-spacing: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--rx-wash);
+  color: var(--text-primary);
+}
+
+/* Thin, dark scrollbars to match the console */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--glow-focus);
+  border-radius: var(--radius-sm);
+}
+
+/* Form field wells (Input / Select) - light up a glow ring on hover, and a
+   full RX glow on focus, so the active field reads instantly. !important is
+   required to override the inline inset-well box-shadow set by the component. */
+.ds-field {
+  transition: box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.ds-field:hover {
+  border-color: var(--border-strong) !important;
+  box-shadow: var(--inset-well), 0 0 0 1px var(--rx-dim), 0 0 12px rgba(52, 214, 196, 0.18) !important;
+}
+.ds-field:focus,
+.ds-field:focus-within {
+  border-color: var(--rx) !important;
+  box-shadow: var(--inset-well), var(--glow-rx) !important;
+}
+
+/* Invalid fields keep the same glow treatment, but in the danger color so the
+   error state stays consistent on hover and focus. */
+.ds-field--invalid:hover {
+  border-color: var(--danger) !important;
+  box-shadow: var(--inset-well), 0 0 0 1px var(--danger), 0 0 16px rgba(255, 90, 90, 0.5) !important;
+}
+.ds-field--invalid:focus,
+.ds-field--invalid:focus-within {
+  border-color: var(--danger) !important;
+  box-shadow: var(--inset-well), 0 0 0 2px var(--danger), 0 0 24px rgba(255, 90, 90, 0.7) !important;
+}
+
+/* Underline tabs: hovering a non-active tab reveals a bottom line in a dimmer
+   accent than the active tab's solid line, so it reads as "candidate, not
+   selected". The active tab keeps its full-strength RX underline. */
+.ds-tab-underline[aria-selected="false"]:hover {
+  border-bottom-color: var(--rx-dim) !important;
+  color: var(--text-2) !important;
+}
+
+/* Segmented tabs: same hover language as the underline tabs - a non-selected
+   segment shows a faint teal wash + dim ring on hover ("candidate"), while the
+   selected segment keeps its solid raised chip. */
+.ds-tab-seg {
+  transition: box-shadow var(--dur) var(--ease), background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.ds-tab-seg[aria-selected="false"]:hover {
+  background: color-mix(in srgb, var(--rx) 9%, transparent) !important;
+  color: var(--text-1) !important;
+  box-shadow: inset 0 0 0 1px var(--rx-dim) !important;
+}
+
+/* Range sliders: appearance:none strips the native thumb, leaving an invisible
+   grab target on a dark track. Give every range a visible RX thumb + filled
+   track feel, a clear hover/active state, and a focus-visible ring. */
+input[type="range"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--bg-panel-2);
+  border-radius: var(--radius-pill);
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--rx);
+  border: 2px solid var(--bg-panel);
+  box-shadow: 0 0 0 1px var(--rx-dim);
+  cursor: grab;
+  transition: box-shadow var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--rx);
+  border: 2px solid var(--bg-panel);
+  box-shadow: 0 0 0 1px var(--rx-dim);
+  cursor: grab;
+}
+input[type="range"]:hover::-webkit-slider-thumb {
+  box-shadow: 0 0 0 1px var(--rx), 0 0 10px rgba(52, 214, 196, 0.45);
+}
+input[type="range"]:active::-webkit-slider-thumb {
+  transform: scale(1.12);
+  cursor: grabbing;
+}
+input[type="range"]:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 2px var(--rx), 0 0 0 5px var(--rx-wash);
+}
+input[type="range"]:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 2px var(--rx), 0 0 0 5px var(--rx-wash);
+}
+
+/* Respect prefers-reduced-motion: kill decorative pulses/animations and
+   collapse transitions for operators who ask for stillness. The TX-active
+   state still reads via color + stripes + text, never motion alone. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

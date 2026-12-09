@@ -1,0 +1,48 @@
+/* ===========================================================================
+   FT-991A WebControl - Spacing, radius, sizing
+   Strict 8px grid. 4px is the only legal half-step (icon gaps, hairline insets).
+   The console is dense: most padding lives at 8-12px, gaps at 8px.
+   =========================================================================== */
+
+:root {
+  /* Space scale (8px grid, 4px half-step) ----------------------------------- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Radius - small and consistent; this is hardware UI, not a marketing site - */
+  --radius-xs: 3px;   /* chips, tags, inputs            */
+  --radius-sm: 5px;   /* buttons, controls             */
+  --radius-md: 8px;   /* widgets / panels              */
+  --radius-lg: 12px;  /* major containers / modals     */
+  --radius-pill: 999px;
+
+  /* Control sizing (hit targets - min 32px dense, 44px for primary CTA) ----- */
+  --control-h-sm: 24px;
+  --control-h: 32px;
+  --control-h-lg: 40px;
+  --ptt-h: 88px;       /* the one big CTA               */
+
+  /* Borders --------------------------------------------------------------- */
+  --bw: 1px;
+  --bw-strong: 2px;
+
+  /* Widget chrome --------------------------------------------------------- */
+  --panel-pad: var(--space-3);
+  --panel-gap: var(--space-2);
+  --grid-gap: var(--space-2);
+
+  /* Layout rails ---------------------------------------------------------- */
+  --topbar-h: 48px;
+  --tabbar-h: 40px;
+  /* chrome-h - the single merged header+tabs row (F0.6). Replaces the old
+     topbar-h + tabbar-h stack (~120px) with one 56px row. */
+  --chrome-h: 56px;
+  --content-max: 1536px;
+}

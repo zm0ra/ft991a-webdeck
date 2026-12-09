@@ -1,0 +1,2647 @@
+{
+  "provenance": "Documentary census transcribed from the audited 2026-12-05 radio catalogue table. This snapshot checks the application inventory against a separately retained audit record; it is not generated from catalog.generated.json. Per-row manufacturer references are recorded below. Application-operation rows intentionally have no manufacturer source because they describe WebDeck application capabilities.",
+  "source_record": "docs/releases/1.0/results/audyt-2026-12-05-katalog.md",
+  "kind_counts": {
+    "menu": 153,
+    "physical": 58,
+    "lcd-function": 53,
+    "operation": 94,
+    "application-operation": 4,
+    "indicator": 14
+  },
+  "records": [
+    {
+      "id": "EX001",
+      "name": "AGC FAST DELAY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX002",
+      "name": "AGC MID DELAY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX003",
+      "name": "AGC SLOW DELAY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX004",
+      "name": "HOME FUNCTION",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX005",
+      "name": "MY CALL INDICATION",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX006",
+      "name": "DISPLAY COLOR",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX007",
+      "name": "DIMMER LED",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX008",
+      "name": "DIMMER TFT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX009",
+      "name": "BAR MTR PEAK HOLD",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX010",
+      "name": "DVS RX OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX011",
+      "name": "DVS TX OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX012",
+      "name": "KEYER TYPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX013",
+      "name": "KEYER DOT/DASH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX014",
+      "name": "CW WEIGHT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX015",
+      "name": "BEACON INTERVAL",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX016",
+      "name": "NUMBER STYLE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX017",
+      "name": "CONTEST NUMBER",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX018",
+      "name": "CW MEMORY 1",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX019",
+      "name": "CW MEMORY 2",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX020",
+      "name": "CW MEMORY 3",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX021",
+      "name": "CW MEMORY 4",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX022",
+      "name": "CW MEMORY 5",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX023",
+      "name": "NB WIDTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX024",
+      "name": "NB REJECTION",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX025",
+      "name": "NB LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX026",
+      "name": "BEEP LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX027",
+      "name": "TIME ZONE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX028",
+      "name": "GPS/232C SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX029",
+      "name": "232C RATE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX030",
+      "name": "232C TOT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX031",
+      "name": "CAT RATE",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX032",
+      "name": "CAT TOT",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX033",
+      "name": "CAT RTS",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX034",
+      "name": "MEM GROUP",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX035",
+      "name": "QUICK SPLIT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX036",
+      "name": "TX TOT",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX037",
+      "name": "MIC SCAN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX038",
+      "name": "MIC SCAN RESUME",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX039",
+      "name": "REF FREQ ADJ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX040",
+      "name": "CLAR MODE SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX041",
+      "name": "AM LCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX042",
+      "name": "AM LCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX043",
+      "name": "AM HCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX044",
+      "name": "AM HCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX045",
+      "name": "AM MIC SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX046",
+      "name": "AM OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX047",
+      "name": "AM PTT SELECT",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX048",
+      "name": "AM PORT SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX049",
+      "name": "AM DATA GAIN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX050",
+      "name": "CW LCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX051",
+      "name": "CW LCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX052",
+      "name": "CW HCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 125, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX053",
+      "name": "CW HCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX054",
+      "name": "CW OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX055",
+      "name": "CW AUTO MODE",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX056",
+      "name": "CW BK-IN TYPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX057",
+      "name": "CW BK-IN DELAY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX058",
+      "name": "CW WAVE SHAPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX059",
+      "name": "CW FREQ DISPLAY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX060",
+      "name": "PC KEYING",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX061",
+      "name": "QSK DELAY TIME",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX062",
+      "name": "DATA MODE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX063",
+      "name": "PSK TONE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX064",
+      "name": "OTHER DISP (SSB)",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX065",
+      "name": "OTHER SHIFT (SSB)",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX066",
+      "name": "DATA LCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX067",
+      "name": "DATA LCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX068",
+      "name": "DATA HCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX069",
+      "name": "DATA HCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX070",
+      "name": "DATA IN SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX071",
+      "name": "DATA PTT SELECT",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX072",
+      "name": "DATA PORT SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX073",
+      "name": "DATA OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX074",
+      "name": "FM MIC SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX075",
+      "name": "FM OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX076",
+      "name": "FM PKT PTT SELECT",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX077",
+      "name": "FM PKT PORT SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX078",
+      "name": "FM PKT TX GAIN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX079",
+      "name": "FM PKT MODE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX080",
+      "name": "RPT SHIFT 28MHz",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX081",
+      "name": "RPT SHIFT 50MHz",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX082",
+      "name": "RPT SHIFT 144MHz",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX083",
+      "name": "RPT SHIFT 430MHz",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX084",
+      "name": "ARS 144MHz",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX085",
+      "name": "ARS 430MHz",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX086",
+      "name": "DCS POLARITY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX087",
+      "name": "RADIO ID",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190, GM1710B s. 6"
+    },
+    {
+      "id": "EX088",
+      "name": "GM DISPLY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190, GM1710B s. 7"
+    },
+    {
+      "id": "EX089",
+      "name": "DISTANCE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190, GM1710B s. 8"
+    },
+    {
+      "id": "EX090",
+      "name": "AMS TX MODE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX091",
+      "name": "STANDBY BEEP",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX092",
+      "name": "RTTY LCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX093",
+      "name": "RTTY LCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX094",
+      "name": "RTTY HCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX095",
+      "name": "RTTY HCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX096",
+      "name": "RTTY SHIFT PORT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX097",
+      "name": "RTTY POLARITY-RX",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX098",
+      "name": "RTTY POLARITY-TX",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX099",
+      "name": "RTTY OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX100",
+      "name": "RTTY SHIFT FREQ",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX101",
+      "name": "RTTY MARK FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX102",
+      "name": "SSB LCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX103",
+      "name": "SSB LCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX104",
+      "name": "SSB HCUT FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX105",
+      "name": "SSB HCUT SLOPE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX106",
+      "name": "SSB MIC SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX107",
+      "name": "SSB OUT LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX108",
+      "name": "SSB PTT SELECT",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX109",
+      "name": "SSB PORT SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX110",
+      "name": "SSB TX BPF",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX111",
+      "name": "APF WIDTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX112",
+      "name": "CONTOUR LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX113",
+      "name": "CONTOUR WIDTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX114",
+      "name": "IF NOTCH WIDTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX115",
+      "name": "SCP DISPLAY MODE",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX116",
+      "name": "SCP SPAN FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX117",
+      "name": "SPECTRUM COLOR",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX118",
+      "name": "WATER FALL COLOR",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX119",
+      "name": "PRMTRC EQ1 FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX120",
+      "name": "PRMTRC EQ1 LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX121",
+      "name": "PRMTRC EQ1 BWTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX122",
+      "name": "PRMTRC EQ2 FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX123",
+      "name": "PRMTRC EQ2 LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX124",
+      "name": "PRMTRC EQ2 BWTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX125",
+      "name": "PRMTRC EQ3 FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX126",
+      "name": "PRMTRC EQ3 LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX127",
+      "name": "PRMTRC EQ3 BWTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX128",
+      "name": "P-PRMTRC EQ1 FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX129",
+      "name": "P-PRMTRC EQ1 LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX130",
+      "name": "P-PRMTRC EQ1 BWTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX131",
+      "name": "P-PRMTRC EQ2 FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX132",
+      "name": "P-PRMTRC EQ2 LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX133",
+      "name": "P-PRMTRC EQ2 BWTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX134",
+      "name": "P-PRMTRC EQ3 FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX135",
+      "name": "P-PRMTRC EQ3 LEVEL",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX136",
+      "name": "P-PRMTRC EQ3 BWTH",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX137",
+      "name": "HF TX MAX POWER",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX138",
+      "name": "50M TX MAX POWER",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX139",
+      "name": "144M TX MAX POWER",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX140",
+      "name": "430M TX MAX POWER",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX141",
+      "name": "TUNER SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX142",
+      "name": "VOX SELECT",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX143",
+      "name": "VOX GAIN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX144",
+      "name": "VOX DELAY",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX145",
+      "name": "ANTI VOX GAIN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX146",
+      "name": "DATA VOX GAIN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX147",
+      "name": "DATA VOX DELAY",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX148",
+      "name": "ANTI DVOX GAIN",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX149",
+      "name": "EMERGENCY FREQ TX",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX150",
+      "name": "RPT/WIRES FREQ",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194, WIRES1712C s. 13"
+    },
+    {
+      "id": "EX151",
+      "name": "PRESET FREQUENCY",
+      "kind": "menu",
+      "panel": "Menu: tylko odczyt",
+      "sources": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194, WIRES1712C s. 13"
+    },
+    {
+      "id": "EX152",
+      "name": "SEARCH SETUP",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 142, CAT1711D w. 194, WIRES1712C s. 14"
+    },
+    {
+      "id": "EX153",
+      "name": "WIRES DG-ID",
+      "kind": "menu",
+      "panel": "Menu: odczyt i zapis",
+      "sources": "OM2111A s. 127, OM2111A s. 142, CAT1711D w. 194, WIRES1712C s. 14"
+    },
+    {
+      "id": "FP01",
+      "name": "ON/OFF",
+      "kind": "physical",
+      "panel": "Opis w atlasie; bez potwierdzonego odwzorowania fizycznego gestu",
+      "sources": "OM2111A s. 20"
+    },
+    {
+      "id": "FP02",
+      "name": "KEY",
+      "kind": "physical",
+      "panel": "Fizyczne gniazdo, opis w atlasie",
+      "sources": "OM2111A s. 20"
+    },
+    {
+      "id": "FP03",
+      "name": "PHONES",
+      "kind": "physical",
+      "panel": "Fizyczne gniazdo, opis w atlasie",
+      "sources": "OM2111A s. 20"
+    },
+    {
+      "id": "FP04",
+      "name": "MIC",
+      "kind": "physical",
+      "panel": "Fizyczne gniazdo, opis w atlasie",
+      "sources": "OM2111A s. 20"
+    },
+    {
+      "id": "FP05",
+      "name": "F(M-LIST)",
+      "kind": "physical",
+      "panel": "Widok funkcji lub menu EX",
+      "sources": "OM2111A s. 21"
+    },
+    {
+      "id": "FP06",
+      "name": "MENU(SETUP)",
+      "kind": "physical",
+      "panel": "Widok funkcji lub menu EX",
+      "sources": "OM2111A s. 21"
+    },
+    {
+      "id": "FP07",
+      "name": "BAND",
+      "kind": "physical",
+      "panel": "Presety pasm pulpitu",
+      "sources": "OM2111A s. 21"
+    },
+    {
+      "id": "FP08",
+      "name": "MODE",
+      "kind": "physical",
+      "panel": "Wybór i wskazanie emisji",
+      "sources": "OM2111A s. 21, OM2111A s. 93"
+    },
+    {
+      "id": "FP09",
+      "name": "MULTI",
+      "kind": "physical",
+      "panel": "Opis w atlasie; bez potwierdzonego odwzorowania fizycznego gestu",
+      "sources": "OM2111A s. 21, OM2111A s. 24"
+    },
+    {
+      "id": "FP10",
+      "name": "A=B",
+      "kind": "physical",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 22"
+    },
+    {
+      "id": "FP11",
+      "name": "A/B",
+      "kind": "physical",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 22"
+    },
+    {
+      "id": "FP12",
+      "name": "RCL/STO",
+      "kind": "physical",
+      "panel": "Atlas, wskazanie kontekstu QMB",
+      "sources": "OM2111A s. 22"
+    },
+    {
+      "id": "FP13",
+      "name": "TUNE",
+      "kind": "physical",
+      "panel": "ATU WŁ./WYŁ. i TUNE na pulpicie nieaktywne",
+      "sources": "OM2111A s. 22"
+    },
+    {
+      "id": "FP14",
+      "name": "C.S",
+      "kind": "physical",
+      "panel": "C.S.P. w pasku narzędzi nieaktywny",
+      "sources": "OM2111A s. 22"
+    },
+    {
+      "id": "FP15",
+      "name": "TXW",
+      "kind": "physical",
+      "panel": "Opis w atlasie; bez potwierdzonego odwzorowania fizycznego gestu",
+      "sources": "OM2111A s. 22"
+    },
+    {
+      "id": "FP16",
+      "name": "Main Tuning Dial",
+      "kind": "physical",
+      "panel": "Edycja VFO i krok strojenia",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP17",
+      "name": "FAST",
+      "kind": "physical",
+      "panel": "Opis w atlasie; bez potwierdzonego odwzorowania fizycznego gestu",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP18",
+      "name": "LOCK",
+      "kind": "physical",
+      "panel": "Opis w atlasie; bez potwierdzonego odwzorowania fizycznego gestu",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP19",
+      "name": "CLAR",
+      "kind": "physical",
+      "panel": "RIT/XIT; pole offsetu oraz SET/CLR nieaktywne",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP20",
+      "name": "V/M",
+      "kind": "physical",
+      "panel": "Wybór kontekstu VFO / MEM i przywołanie pamięci",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP21",
+      "name": "A▶M",
+      "kind": "physical",
+      "panel": "Pamięci: edycja istniejących kanałów; brak potwierdzenia kopii A do M",
+      "sources": "OM2111A s. 23, OM2111A s. 107"
+    },
+    {
+      "id": "FP22",
+      "name": "SPLIT",
+      "kind": "physical",
+      "panel": "Wyświetlany kierunek TX, skrót SPLIT nieaktywny",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP23",
+      "name": "CLAR/VFO-B",
+      "kind": "physical",
+      "panel": "Odczyt B, wybór edycji B i odczyt clarifiera",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP24",
+      "name": "RF GAIN",
+      "kind": "physical",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 23, OM2111A s. 57"
+    },
+    {
+      "id": "FP25",
+      "name": "AF GAIN",
+      "kind": "physical",
+      "panel": "Suwak AF",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "FP26",
+      "name": "GND",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 27"
+    },
+    {
+      "id": "FP27",
+      "name": "ANT 144/430 MHz",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 27"
+    },
+    {
+      "id": "FP28",
+      "name": "RTTY/DATA",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 27"
+    },
+    {
+      "id": "FP29",
+      "name": "TUN/LIN",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 27"
+    },
+    {
+      "id": "FP30",
+      "name": "GPS/CAT",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 27"
+    },
+    {
+      "id": "FP31",
+      "name": "DC IN",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 27"
+    },
+    {
+      "id": "FP32",
+      "name": "USB",
+      "kind": "physical",
+      "panel": "Połączenie USB przez Web Serial",
+      "sources": "OM2111A s. 28"
+    },
+    {
+      "id": "FP33",
+      "name": "EXT SPKR",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 28"
+    },
+    {
+      "id": "FP34",
+      "name": "REM/ALC",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 28"
+    },
+    {
+      "id": "FP35",
+      "name": "ANT HF/50 MHz",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 28"
+    },
+    {
+      "id": "FP36",
+      "name": "Cooling fan",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 28"
+    },
+    {
+      "id": "FP37",
+      "name": "MH-31A8J PTT",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 29, OM2111A s. 113"
+    },
+    {
+      "id": "FP38",
+      "name": "MH-31A8J DWN",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 29, OM2111A s. 113, OM2111A s. 45"
+    },
+    {
+      "id": "FP39",
+      "name": "MH-31A8J FST",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 29, OM2111A s. 45"
+    },
+    {
+      "id": "FP40",
+      "name": "MH-31A8J UP",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 29, OM2111A s. 113, OM2111A s. 45"
+    },
+    {
+      "id": "FP41",
+      "name": "MH-31A8J Microphone element",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 29"
+    },
+    {
+      "id": "FP42",
+      "name": "MH-31A8J TONE selector",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 29"
+    },
+    {
+      "id": "FP43",
+      "name": "MH-36E8J DWN",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP44",
+      "name": "MH-36E8J UP",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP45",
+      "name": "MH-36E8J Microphone element",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP46",
+      "name": "MH-36E8J DTMF indicator",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP47",
+      "name": "MH-36E8J PTT",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP48",
+      "name": "MH-36E8J DTMF keypad",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP49",
+      "name": "MH-36E8J LOCK",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP50",
+      "name": "MH-36E8J LAMP",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP51",
+      "name": "MH-36E8J A",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP52",
+      "name": "MH-36E8J B",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 31"
+    },
+    {
+      "id": "FP53",
+      "name": "FH-2 1-5",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 30"
+    },
+    {
+      "id": "FP54",
+      "name": "FH-2 Cursor",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 30"
+    },
+    {
+      "id": "FP55",
+      "name": "FH-2 P/B",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 30"
+    },
+    {
+      "id": "FP56",
+      "name": "FH-2 LOCK",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 30"
+    },
+    {
+      "id": "FP57",
+      "name": "FH-2 MEM",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 30"
+    },
+    {
+      "id": "FP58",
+      "name": "FH-2 DEC",
+      "kind": "physical",
+      "panel": "Fizyczne złącze, element lub akcesorium",
+      "sources": "OM2111A s. 30"
+    },
+    {
+      "id": "MF01",
+      "name": "BACK / FWD",
+      "kind": "lcd-function",
+      "panel": "Pomoc F/M-LIST i widok funkcji w aplikacji",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "MF02",
+      "name": "SWAP F1-F4",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "MF03",
+      "name": "METER",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "MF04",
+      "name": "RF PWR",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 61"
+    },
+    {
+      "id": "MF05",
+      "name": "MIC GAIN",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 61, OM2111A s. 62"
+    },
+    {
+      "id": "MF06",
+      "name": "SWEEP",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 42, OM2111A s. 43"
+    },
+    {
+      "id": "MF07",
+      "name": "5/10Hz",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 23"
+    },
+    {
+      "id": "MF08",
+      "name": "CH DIAL",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 44"
+    },
+    {
+      "id": "MF09",
+      "name": "SQL",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 33, OM2111A s. 113"
+    },
+    {
+      "id": "MF10",
+      "name": "MCH",
+      "kind": "lcd-function",
+      "panel": "Pamięci",
+      "sources": "OM2111A s. 104"
+    },
+    {
+      "id": "MF11",
+      "name": "GRP",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 112, OM2111A s. 110"
+    },
+    {
+      "id": "MF12",
+      "name": "HOME",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 105"
+    },
+    {
+      "id": "MF13",
+      "name": "SCAN",
+      "kind": "lcd-function",
+      "panel": "Pulpit CW: SCAN OFF/UP/DOWN. /scan przekierowuje do Pamięci",
+      "sources": "OM2111A s. 113, OM2111A s. 114, OM2111A s. 115"
+    },
+    {
+      "id": "MF14",
+      "name": "ATT",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 47"
+    },
+    {
+      "id": "MF15",
+      "name": "IPO",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 48"
+    },
+    {
+      "id": "MF16",
+      "name": "NB",
+      "kind": "lcd-function",
+      "panel": "Przełącznik filtru",
+      "sources": "OM2111A s. 49"
+    },
+    {
+      "id": "MF17",
+      "name": "CONT",
+      "kind": "lcd-function",
+      "panel": "Włącznik i regulator filtru",
+      "sources": "OM2111A s. 50"
+    },
+    {
+      "id": "MF18",
+      "name": "SHIFT",
+      "kind": "lcd-function",
+      "panel": "IF SHIFT od -1000 do +1000 Hz",
+      "sources": "OM2111A s. 51"
+    },
+    {
+      "id": "MF19",
+      "name": "WIDTH",
+      "kind": "lcd-function",
+      "panel": "WIDTH w CW i niezależny przełącznik NAR",
+      "sources": "OM2111A s. 52"
+    },
+    {
+      "id": "MF20",
+      "name": "NAR/WIDE",
+      "kind": "lcd-function",
+      "panel": "WIDTH w CW i niezależny przełącznik NAR",
+      "sources": "OM2111A s. 54"
+    },
+    {
+      "id": "MF21",
+      "name": "NOTCH",
+      "kind": "lcd-function",
+      "panel": "Włącznik i regulator filtru",
+      "sources": "OM2111A s. 55"
+    },
+    {
+      "id": "MF22",
+      "name": "DNF",
+      "kind": "lcd-function",
+      "panel": "Przełącznik filtru",
+      "sources": "OM2111A s. 56"
+    },
+    {
+      "id": "MF23",
+      "name": "DNR",
+      "kind": "lcd-function",
+      "panel": "Włącznik i regulator filtru",
+      "sources": "OM2111A s. 56"
+    },
+    {
+      "id": "MF24",
+      "name": "APF",
+      "kind": "lcd-function",
+      "panel": "Włącznik APF w CW i menu EX111",
+      "sources": "OM2111A s. 58"
+    },
+    {
+      "id": "MF25",
+      "name": "AGC",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 59"
+    },
+    {
+      "id": "MF26",
+      "name": "MOX",
+      "kind": "lcd-function",
+      "panel": "PTT ręczne, STOP i odczyt stanu",
+      "sources": "OM2111A s. 62"
+    },
+    {
+      "id": "MF27",
+      "name": "VOX",
+      "kind": "lcd-function",
+      "panel": "Odczyt VOX i blokada operacji; przycisk VOX w pasku nieaktywny",
+      "sources": "OM2111A s. 72, OM2111A s. 73"
+    },
+    {
+      "id": "MF28",
+      "name": "MIC-EQ",
+      "kind": "lcd-function",
+      "panel": "Menu EX119-136: parametry korektora mikrofonu",
+      "sources": "OM2111A s. 65"
+    },
+    {
+      "id": "MF29",
+      "name": "PROC",
+      "kind": "lcd-function",
+      "panel": "Regulator poziomu PROC",
+      "sources": "OM2111A s. 68"
+    },
+    {
+      "id": "MF30",
+      "name": "MONI",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 74"
+    },
+    {
+      "id": "MF31",
+      "name": "BK-IN",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 78, OM2111A s. 71, OM2111A s. 80"
+    },
+    {
+      "id": "MF32",
+      "name": "KEYER",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 80"
+    },
+    {
+      "id": "MF33",
+      "name": "SPEED",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 80"
+    },
+    {
+      "id": "MF34",
+      "name": "ZIN",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 84"
+    },
+    {
+      "id": "MF35",
+      "name": "SPOT",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 84"
+    },
+    {
+      "id": "MF36",
+      "name": "PITCH",
+      "kind": "lcd-function",
+      "panel": "Pulpit / panel funkcji",
+      "sources": "OM2111A s. 85"
+    },
+    {
+      "id": "MF37",
+      "name": "MEM",
+      "kind": "lcd-function",
+      "panel": "Częściowo: wybrane nastawy lub czynności",
+      "sources": "OM2111A s. 70, OM2111A s. 88"
+    },
+    {
+      "id": "MF38",
+      "name": "CH1",
+      "kind": "lcd-function",
+      "panel": "Odczyt i zapis tekstu pamięci CW",
+      "sources": "OM2111A s. 70, OM2111A s. 71, OM2111A s. 90, OM2111A s. 92"
+    },
+    {
+      "id": "MF39",
+      "name": "CH2",
+      "kind": "lcd-function",
+      "panel": "Odczyt i zapis tekstu pamięci CW",
+      "sources": "OM2111A s. 70, OM2111A s. 71, OM2111A s. 90, OM2111A s. 92"
+    },
+    {
+      "id": "MF40",
+      "name": "CH3",
+      "kind": "lcd-function",
+      "panel": "Odczyt i zapis tekstu pamięci CW",
+      "sources": "OM2111A s. 70, OM2111A s. 71, OM2111A s. 90, OM2111A s. 92"
+    },
+    {
+      "id": "MF41",
+      "name": "CH4",
+      "kind": "lcd-function",
+      "panel": "Odczyt i zapis tekstu pamięci CW",
+      "sources": "OM2111A s. 70, OM2111A s. 71, OM2111A s. 90, OM2111A s. 92"
+    },
+    {
+      "id": "MF42",
+      "name": "CH5",
+      "kind": "lcd-function",
+      "panel": "Odczyt i zapis tekstu pamięci CW",
+      "sources": "OM2111A s. 70, OM2111A s. 71, OM2111A s. 90, OM2111A s. 92"
+    },
+    {
+      "id": "MF43",
+      "name": "DEC / DEL (contest counter)",
+      "kind": "lcd-function",
+      "panel": "Brak akcji w odpowiednim widoku pulpitu",
+      "sources": "OM2111A s. 30, OM2111A s. 92"
+    },
+    {
+      "id": "MF44",
+      "name": "TONE/DCS",
+      "kind": "lcd-function",
+      "panel": "CTCSS, DCS i kierunek przez CAT; osobny CTCSS RX nieaktywny",
+      "sources": "OM2111A s. 96"
+    },
+    {
+      "id": "MF45",
+      "name": "TONE",
+      "kind": "lcd-function",
+      "panel": "CTCSS, DCS i kierunek przez CAT; osobny CTCSS RX nieaktywny",
+      "sources": "OM2111A s. 94"
+    },
+    {
+      "id": "MF46",
+      "name": "DCS",
+      "kind": "lcd-function",
+      "panel": "CTCSS, DCS i kierunek przez CAT; osobny CTCSS RX nieaktywny",
+      "sources": "OM2111A s. 96"
+    },
+    {
+      "id": "MF47",
+      "name": "RPT",
+      "kind": "lcd-function",
+      "panel": "CTCSS, DCS i kierunek przez CAT; osobny CTCSS RX nieaktywny",
+      "sources": "OM2111A s. 94"
+    },
+    {
+      "id": "MF48",
+      "name": "REV",
+      "kind": "lcd-function",
+      "panel": "REV i 1750 na pulpicie nieaktywne",
+      "sources": "OM2111A s. 94"
+    },
+    {
+      "id": "MF49",
+      "name": "T.CALL",
+      "kind": "lcd-function",
+      "panel": "REV i 1750 na pulpicie nieaktywne",
+      "sources": "OM2111A s. 95"
+    },
+    {
+      "id": "MF50",
+      "name": "GM",
+      "kind": "lcd-function",
+      "panel": "Atlas GM; brak ścieżki monitorowania w sprawdzonych widokach",
+      "sources": "OM2111A s. 119, OM2111A s. 99, OM2111A s. 100"
+    },
+    {
+      "id": "MF51",
+      "name": "AMS",
+      "kind": "lcd-function",
+      "panel": "Wybór FM lub C4FM; AMS nieustalone",
+      "sources": "OM2111A s. 40, OM2111A s. 41, OM2111A s. 101"
+    },
+    {
+      "id": "MF52",
+      "name": "DIGITAL",
+      "kind": "lcd-function",
+      "panel": "Wybór C4FM wśród emisji; parametry cyfrowe w menu",
+      "sources": "OM2111A s. 41, OM2111A s. 97, OM2111A s. 101"
+    },
+    {
+      "id": "MF53",
+      "name": "DT GAIN",
+      "kind": "lcd-function",
+      "panel": "Wybór C4FM wśród emisji; parametry cyfrowe w menu",
+      "sources": "OM2111A s. 24"
+    },
+    {
+      "id": "OP01",
+      "name": "Uruchomienie i zakończenie pracy",
+      "kind": "operation",
+      "panel": "Połączenie/rozłączenie CAT; fizyczne włączanie radia pozostaje nieustalone",
+      "sources": "OM2111A s. 32"
+    },
+    {
+      "id": "OP02",
+      "name": "Zwykły protokół CAT",
+      "kind": "operation",
+      "panel": "Połączenie USB przez Web Serial",
+      "sources": "CAT1711D s. 2"
+    },
+    {
+      "id": "OP03",
+      "name": "USB Dual UART i sygnały sterujące",
+      "kind": "operation",
+      "panel": "Połączenie USB przez Web Serial",
+      "sources": "OM2111A s. 28, OM2111A s. 121-122, OM2111A s. 123"
+    },
+    {
+      "id": "OP05",
+      "name": "Zakres częstotliwości i region",
+      "kind": "operation",
+      "panel": "Edycja VFO z walidacją trzech zakresów RX",
+      "sources": "OM2111A s. 148"
+    },
+    {
+      "id": "OP06",
+      "name": "Strojenie VFO-A",
+      "kind": "operation",
+      "panel": "Edycja VFO i krok strojenia",
+      "sources": "OM2111A s. 44, OM2111A s. 45"
+    },
+    {
+      "id": "OP07",
+      "name": "Strojenie VFO-B",
+      "kind": "operation",
+      "panel": "Odczyt B, wybór edycji B i odczyt clarifiera",
+      "sources": "OM2111A s. 76, OM2111A s. 77"
+    },
+    {
+      "id": "OP08",
+      "name": "Pasma i trójpoziomowy band stack",
+      "kind": "operation",
+      "panel": "Presety pasm pulpitu",
+      "sources": "OM2111A s. 33, OM2111A s. 34, OM2111A s. 35, OM2111A s. 39"
+    },
+    {
+      "id": "OP09",
+      "name": "Tryby pracy radia",
+      "kind": "operation",
+      "panel": "Wybór i wskazanie emisji",
+      "sources": "OM2111A s. 21"
+    },
+    {
+      "id": "OP10",
+      "name": "SPLIT i kierunek A/B",
+      "kind": "operation",
+      "panel": "Wyświetlany kierunek TX, skrót SPLIT nieaktywny",
+      "sources": "OM2111A s. 76"
+    },
+    {
+      "id": "OP11",
+      "name": "Quick SPLIT",
+      "kind": "operation",
+      "panel": "Wyświetlany kierunek TX, skrót SPLIT nieaktywny",
+      "sources": "OM2111A s. 77"
+    },
+    {
+      "id": "OP12",
+      "name": "Clarifier RX/TX/TRX",
+      "kind": "operation",
+      "panel": "RIT/XIT; pole offsetu oraz SET/CLR nieaktywne",
+      "sources": "OM2111A s. 36, OM2111A s. 75"
+    },
+    {
+      "id": "OP13",
+      "name": "Odczyt kanału pamięci",
+      "kind": "operation",
+      "panel": "Odczyt banku pamięci",
+      "sources": "OM2111A s. 103"
+    },
+    {
+      "id": "OP14",
+      "name": "Zapis kanału pamięci",
+      "kind": "operation",
+      "panel": "Edycja nazwy, częstotliwości RX i trybu istniejącego wpisu",
+      "sources": "OM2111A s. 104"
+    },
+    {
+      "id": "OP15",
+      "name": "Etykieta kanału",
+      "kind": "operation",
+      "panel": "Edycja nazwy, częstotliwości RX i trybu istniejącego wpisu",
+      "sources": "OM2111A s. 106"
+    },
+    {
+      "id": "OP16",
+      "name": "Kasowanie i przywracanie pamięci",
+      "kind": "operation",
+      "panel": "Edycja istniejących wpisów ograniczona do nazwy, RX i trybu",
+      "sources": "OM2111A s. 107"
+    },
+    {
+      "id": "OP17",
+      "name": "Memory Check",
+      "kind": "operation",
+      "panel": "Odczyt kontekstu i danych banku",
+      "sources": "OM2111A s. 107"
+    },
+    {
+      "id": "OP18",
+      "name": "Memory Tune",
+      "kind": "operation",
+      "panel": "Odczyt kontekstu i danych banku",
+      "sources": "OM2111A s. 108"
+    },
+    {
+      "id": "OP19",
+      "name": "Split Memory",
+      "kind": "operation",
+      "panel": "Edycja istniejących wpisów ograniczona do nazwy, RX i trybu",
+      "sources": "OM2111A s. 109"
+    },
+    {
+      "id": "OP20",
+      "name": "HOME recall i zapis",
+      "kind": "operation",
+      "panel": "Odczyt kontekstu i danych banku",
+      "sources": "OM2111A s. 105"
+    },
+    {
+      "id": "OP21",
+      "name": "QMB pięciu ostatnich nastaw",
+      "kind": "operation",
+      "panel": "Atlas, wskazanie kontekstu QMB",
+      "sources": "OM2111A s. 103"
+    },
+    {
+      "id": "OP22",
+      "name": "Grupy pamięci",
+      "kind": "operation",
+      "panel": "Odczyt kontekstu i danych banku",
+      "sources": "OM2111A s. 110"
+    },
+    {
+      "id": "OP23",
+      "name": "PMS zakres strojenia/skanowania",
+      "kind": "operation",
+      "panel": "Odczyt kontekstu i danych banku",
+      "sources": "OM2111A s. 115"
+    },
+    {
+      "id": "OP24",
+      "name": "VFO i Memory scan",
+      "kind": "operation",
+      "panel": "Pulpit CW: SCAN OFF/UP/DOWN. /scan przekierowuje do Pamięci",
+      "sources": "OM2111A s. 113, OM2111A s. 114"
+    },
+    {
+      "id": "OP25",
+      "name": "Lokalny RF spectrum i waterfall",
+      "kind": "operation",
+      "panel": "Wodospad audio i AF-FFT, natywny RF SWEEP na radiu",
+      "sources": "OM2111A s. 42, OM2111A s. 43"
+    },
+    {
+      "id": "OP26",
+      "name": "Automatyczny roofing filter",
+      "kind": "operation",
+      "panel": "Automatyczny filtr wejściowy radia; atlas",
+      "sources": "OM2111A s. 46"
+    },
+    {
+      "id": "OP27",
+      "name": "Głos SSB",
+      "kind": "operation",
+      "panel": "SSB i ręczne PTT",
+      "sources": "OM2111A s. 61, OM2111A s. 62, OM2111A s. 65, OM2111A s. 66, OM2111A s. 67, OM2111A s. 68, OM2111A s. 69"
+    },
+    {
+      "id": "OP28",
+      "name": "Głos AM",
+      "kind": "operation",
+      "panel": "AM i AM-N",
+      "sources": "OM2111A s. 61, OM2111A s. 62"
+    },
+    {
+      "id": "OP29",
+      "name": "Głos FM",
+      "kind": "operation",
+      "panel": "FM i FM-N",
+      "sources": "OM2111A s. 91-93"
+    },
+    {
+      "id": "OP30",
+      "name": "Głos C4FM DN/VW",
+      "kind": "operation",
+      "panel": "Wybór C4FM wśród emisji; parametry cyfrowe w menu",
+      "sources": "OM2111A s. 97"
+    },
+    {
+      "id": "OP31",
+      "name": "AMS automatyczny wybór FM/C4FM",
+      "kind": "operation",
+      "panel": "Wybór FM lub C4FM; AMS nieustalone",
+      "sources": "OM2111A s. 40, OM2111A s. 41"
+    },
+    {
+      "id": "OP32",
+      "name": "Macierz torów głos/dane/USB",
+      "kind": "operation",
+      "panel": "Wybór torów audio i dane USB",
+      "sources": "OM2111A s. 120, OM2111A s. 121-122, OM2111A s. 123"
+    },
+    {
+      "id": "OP33",
+      "name": "Radiowa sesja VOX",
+      "kind": "operation",
+      "panel": "Odczyt VOX i blokada operacji; przycisk VOX w pasku nieaktywny",
+      "sources": "OM2111A s. 72"
+    },
+    {
+      "id": "OP34",
+      "name": "PTT CAT i MOX",
+      "kind": "operation",
+      "panel": "PTT ręczne, STOP i odczyt stanu",
+      "sources": "CAT1711D s. 17"
+    },
+    {
+      "id": "OP35",
+      "name": "Mierniki i stan zgłaszany",
+      "kind": "operation",
+      "panel": "Panel mierników nadajnika",
+      "sources": "CAT1711D s. 15"
+    },
+    {
+      "id": "OP36",
+      "name": "ATU: enable, tune i pamięć dopasowania",
+      "kind": "operation",
+      "panel": "ATU WŁ./WYŁ. i TUNE na pulpicie nieaktywne",
+      "sources": "OM2111A s. 63, OM2111A s. 64"
+    },
+    {
+      "id": "OP37",
+      "name": "DVS nagranie",
+      "kind": "operation",
+      "panel": "Nagrania aplikacji i pamięci DVS radia stanowią osobne funkcje",
+      "sources": "OM2111A s. 70"
+    },
+    {
+      "id": "OP38",
+      "name": "DVS odsłuch i TX replay",
+      "kind": "operation",
+      "panel": "Nagrania aplikacji i pamięci DVS radia stanowią osobne funkcje",
+      "sources": "OM2111A s. 71"
+    },
+    {
+      "id": "OP39",
+      "name": "CW klucz i paddle",
+      "kind": "operation",
+      "panel": "Panel CW: KEYER, BK-IN; pozycje menu klucza",
+      "sources": "OM2111A s. 78, OM2111A s. 79-80, OM2111A s. 81, OM2111A s. 82, OM2111A s. 83"
+    },
+    {
+      "id": "OP40",
+      "name": "CW tekstowa pamięć i intencja",
+      "kind": "operation",
+      "panel": "Edycja tekstu CH1-5, nadanie wpisanego tekstu przez CH5",
+      "sources": "OM2111A s. 86, OM2111A s. 87, OM2111A s. 88, OM2111A s. 89, OM2111A s. 90"
+    },
+    {
+      "id": "OP41",
+      "name": "CW pamięć manipulatora",
+      "kind": "operation",
+      "panel": "Panel CW: KEYER, BK-IN; pozycje menu klucza",
+      "sources": "OM2111A s. 86, OM2111A s. 87, OM2111A s. 88"
+    },
+    {
+      "id": "OP42",
+      "name": "CW ZIN, SPOT i PITCH",
+      "kind": "operation",
+      "panel": "ZIN, SPOT, PITCH w CW",
+      "sources": "OM2111A s. 84, OM2111A s. 85"
+    },
+    {
+      "id": "OP43",
+      "name": "CW numer konkursowy i DEC",
+      "kind": "operation",
+      "panel": "Parametry licznika i powtarzania w menu; DEC/DEL poza widokiem",
+      "sources": "OM2111A s. 89, OM2111A s. 90"
+    },
+    {
+      "id": "OP44",
+      "name": "Radiowy repeat CW",
+      "kind": "operation",
+      "panel": "Parametry licznika i powtarzania w menu; DEC/DEL poza widokiem",
+      "sources": "OM2111A s. 90, OM2111A s. 91-93"
+    },
+    {
+      "id": "OP45",
+      "name": "RTTY FSK i AFSK",
+      "kind": "operation",
+      "panel": "Wybór RTTY-L i RTTY-U oraz ustawień menu",
+      "sources": "OM2111A s. 120, OM2111A s. 121-122"
+    },
+    {
+      "id": "OP46",
+      "name": "DATA PSK/OTHER i AFSK",
+      "kind": "operation",
+      "panel": "DATA-L/DATA-U oraz ustawienia menu",
+      "sources": "OM2111A s. 121-122, OM2111A s. 123"
+    },
+    {
+      "id": "OP47",
+      "name": "Przemiennik FM, CTCSS i DCS",
+      "kind": "operation",
+      "panel": "CTCSS, DCS i kierunek przez CAT; osobny CTCSS RX nieaktywny",
+      "sources": "OM2111A s. 94, OM2111A s. 95, OM2111A s. 96"
+    },
+    {
+      "id": "OP48",
+      "name": "REV i1750Hz T.CALL",
+      "kind": "operation",
+      "panel": "REV i 1750 na pulpicie nieaktywne",
+      "sources": "OM2111A s. 94, OM2111A s. 95"
+    },
+    {
+      "id": "OP49",
+      "name": "DG-ID pary TX/RX i pamięci",
+      "kind": "operation",
+      "panel": "Opis w pomocy, brak potwierdzonego widoku programowania",
+      "sources": "OM2111A s. 99"
+    },
+    {
+      "id": "OP50",
+      "name": "DP-ID rejestracja",
+      "kind": "operation",
+      "panel": "Opis w pomocy, brak potwierdzonego widoku programowania",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP51",
+      "name": "DP-ID usunięcie",
+      "kind": "operation",
+      "panel": "Opis w pomocy, brak potwierdzonego widoku programowania",
+      "sources": "OM2111A s. 102"
+    },
+    {
+      "id": "OP52",
+      "name": "DR-2X zdalne polecenia",
+      "kind": "operation",
+      "panel": "Opis w pomocy, brak potwierdzonego widoku programowania",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP53",
+      "name": "GPS i ręczna pozycja",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 116, OM2111A s. 117-118"
+    },
+    {
+      "id": "OP54",
+      "name": "GM monitoring grupy",
+      "kind": "operation",
+      "panel": "Atlas GM; brak ścieżki monitorowania w sprawdzonych widokach",
+      "sources": "GM1710B s. 3"
+    },
+    {
+      "id": "OP55",
+      "name": "Znak, czas i format SETUP",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 10"
+    },
+    {
+      "id": "OP56",
+      "name": "Reset tylko pamięci",
+      "kind": "operation",
+      "panel": "Opis procedury resetu w pomocy",
+      "sources": "OM2111A s. 12"
+    },
+    {
+      "id": "OP57",
+      "name": "Reset menu",
+      "kind": "operation",
+      "panel": "Opis procedury resetu w pomocy",
+      "sources": "OM2111A s. 12"
+    },
+    {
+      "id": "OP58",
+      "name": "Reset menu i pamięci",
+      "kind": "operation",
+      "panel": "Opis procedury resetu w pomocy",
+      "sources": "OM2111A s. 12"
+    },
+    {
+      "id": "OP59",
+      "name": "Pełny reset",
+      "kind": "operation",
+      "panel": "Opis procedury resetu w pomocy",
+      "sources": "OM2111A s. 12"
+    },
+    {
+      "id": "OP60",
+      "name": "Kalibracja iwarunki fizycznej stacji",
+      "kind": "operation",
+      "panel": "Czynność fizyczna, opis w pomocy",
+      "sources": "OM2111A s. 1-19"
+    },
+    {
+      "id": "OP61",
+      "name": "FC-40 zewnętrzny tuner",
+      "kind": "operation",
+      "panel": "Opis akcesorium w pomocy",
+      "sources": "OM2111A s. 143, OM2111A s. 144"
+    },
+    {
+      "id": "OP62",
+      "name": "ATAS inicjalizacja i auto/manualtune",
+      "kind": "operation",
+      "panel": "Opis akcesorium w pomocy",
+      "sources": "OM2111A s. 145, OM2111A s. 146"
+    },
+    {
+      "id": "OP66",
+      "name": "WIRES-X localnode C4FM",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 6"
+    },
+    {
+      "id": "OP67",
+      "name": "WIRES-X wyszukanienode i anulowanie",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 6"
+    },
+    {
+      "id": "OP68",
+      "name": "WIRES-X lista ALL",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 8"
+    },
+    {
+      "id": "OP69",
+      "name": "WIRES-X wyszukiwanienazwy",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 8"
+    },
+    {
+      "id": "OP70",
+      "name": "WIRES-X reconnect ostatniego",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 9"
+    },
+    {
+      "id": "OP71",
+      "name": "WIRES-X direct DTMFID",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 9"
+    },
+    {
+      "id": "OP72",
+      "name": "WIRES-X rozłączeniecyfrowe",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 9"
+    },
+    {
+      "id": "OP73",
+      "name": "WIRES-X analogconnect",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 10"
+    },
+    {
+      "id": "OP74",
+      "name": "WIRES-X analogdisconnect",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 10"
+    },
+    {
+      "id": "OP75",
+      "name": "WIRES-X rozmowa",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 10"
+    },
+    {
+      "id": "OP76",
+      "name": "WIRES-X presetsearch",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 11"
+    },
+    {
+      "id": "OP77",
+      "name": "WIRES-X FAVORITEadd",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 12"
+    },
+    {
+      "id": "OP78",
+      "name": "WIRES-X FAVORITErecall",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 12"
+    },
+    {
+      "id": "OP79",
+      "name": "WIRES-X FAVORITEdelete",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "WIRES1712C s. 12"
+    },
+    {
+      "id": "OP80",
+      "name": "DR-2X activate",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP81",
+      "name": "DR-2X deactivate",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP82",
+      "name": "DR-2X C4FM mode",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP83",
+      "name": "DR-2X power",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP84",
+      "name": "DR-2X voice record",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP85",
+      "name": "DR-2X voice play",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP86",
+      "name": "DR-2X voice stop",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP87",
+      "name": "DR-2X emergency",
+      "kind": "operation",
+      "panel": "Opis w pomocy. W badanych widokach brak potwierdzonej sterującej kontrolki",
+      "sources": "OM2111A s. 100-101"
+    },
+    {
+      "id": "OP88",
+      "name": "Podpórka/pochylenie panelu",
+      "kind": "operation",
+      "panel": "Czynność fizyczna, opis w pomocy",
+      "sources": "OM2111A s. 9"
+    },
+    {
+      "id": "OP89",
+      "name": "Opór głównego pokrętła",
+      "kind": "operation",
+      "panel": "Czynność fizyczna, opis w pomocy",
+      "sources": "OM2111A s. 9"
+    },
+    {
+      "id": "OP90",
+      "name": "SETUP/data",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 10"
+    },
+    {
+      "id": "OP91",
+      "name": "SETUP/czas",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 10"
+    },
+    {
+      "id": "OP92",
+      "name": "SETUP/format daty",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 10"
+    },
+    {
+      "id": "OP93",
+      "name": "SETUP/UTC-local",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 10"
+    },
+    {
+      "id": "OP94",
+      "name": "SETUP/DST",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 10"
+    },
+    {
+      "id": "OP95",
+      "name": "SETUP/MY CALL",
+      "kind": "operation",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 11"
+    },
+    {
+      "id": "OP96",
+      "name": "Instalacja/uchwyt MMB-90",
+      "kind": "operation",
+      "panel": "Czynność fizyczna, opis w pomocy",
+      "sources": "OM2111A s. 147"
+    },
+    {
+      "id": "OP111",
+      "name": "CAT ENT KEY",
+      "kind": "operation",
+      "panel": "Pomoc i operacje pamięci w panelu",
+      "sources": "CAT1711D s. 2"
+    },
+    {
+      "id": "OP112",
+      "name": "Memory do VFO-A",
+      "kind": "operation",
+      "panel": "Pomoc i operacje pamięci w panelu",
+      "sources": "CAT1711D s. 2"
+    },
+    {
+      "id": "OP04",
+      "name": "Binary clone i obraz konfiguracji",
+      "kind": "application-operation",
+      "panel": "Odczyt i porównanie obrazów 32 KiB oraz kopia ustawień EX",
+      "sources": ""
+    },
+    {
+      "id": "OP63",
+      "name": "SWR sweep aplikacji",
+      "kind": "application-operation",
+      "panel": "Historia SWR na pulpicie. /measurements przekierowuje na pulpit",
+      "sources": ""
+    },
+    {
+      "id": "OP64",
+      "name": "APRS RF aplikacji",
+      "kind": "application-operation",
+      "panel": "Brak dostępnego widoku modemu APRS. /aprs przekierowuje na pulpit",
+      "sources": ""
+    },
+    {
+      "id": "OP65",
+      "name": "SSTV aplikacji",
+      "kind": "application-operation",
+      "panel": "Brak dostępnego widoku modemu SSTV. /sstv przekierowuje na pulpit, a LegacyDigital otrzymuje tryb CW",
+      "sources": ""
+    },
+    {
+      "id": "OP97",
+      "name": "Operating mode context",
+      "kind": "indicator",
+      "panel": "Odczyt kontekstu i danych banku",
+      "sources": "OM2111A s. 24"
+    },
+    {
+      "id": "OP98",
+      "name": "Modulation",
+      "kind": "indicator",
+      "panel": "Wybór i wskazanie emisji",
+      "sources": "OM2111A s. 24"
+    },
+    {
+      "id": "OP99",
+      "name": "HI-SWR",
+      "kind": "indicator",
+      "panel": "Miernik SWR w czasie TX",
+      "sources": "OM2111A s. 24"
+    },
+    {
+      "id": "OP100",
+      "name": "MULTI assignment",
+      "kind": "indicator",
+      "panel": "Opis wskaźnika w atlasie",
+      "sources": "OM2111A s. 24"
+    },
+    {
+      "id": "OP101",
+      "name": "Function flags",
+      "kind": "indicator",
+      "panel": "Opis wskaźnika w atlasie",
+      "sources": "OM2111A s. 24"
+    },
+    {
+      "id": "OP102",
+      "name": "PLAY / REC",
+      "kind": "indicator",
+      "panel": "Opis wskaźnika w atlasie",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP103",
+      "name": "S-meter",
+      "kind": "indicator",
+      "panel": "S-metr, historia i eksport CSV z pulpitu",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP104",
+      "name": "TX meters",
+      "kind": "indicator",
+      "panel": "Panel mierników nadajnika",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP105",
+      "name": "Spectrum / waterfall",
+      "kind": "indicator",
+      "panel": "Wodospad audio i AF-FFT, natywny RF SWEEP na radiu",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP106",
+      "name": "Operating frequency",
+      "kind": "indicator",
+      "panel": "Edycja VFO i krok strojenia",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP107",
+      "name": "Clock",
+      "kind": "indicator",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP108",
+      "name": "GPS captured",
+      "kind": "indicator",
+      "panel": "Zegar aplikacji, informacje stacji i pomoc; nastawy EX według katalogu",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP109",
+      "name": "VFO B / clarifier",
+      "kind": "indicator",
+      "panel": "Odczyt B, wybór edycji B i odczyt clarifiera",
+      "sources": "OM2111A s. 25"
+    },
+    {
+      "id": "OP110",
+      "name": "RX/TX LEDs",
+      "kind": "indicator",
+      "panel": "Stan RX/TX wg CAT",
+      "sources": "OM2111A s. 26"
+    }
+  ],
+  "record_count": 376
+}

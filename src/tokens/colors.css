@@ -1,0 +1,127 @@
+/* ===========================================================================
+   FT-991A WebControl - Color tokens
+   A dark, low-glare operator console palette. Hue is reserved for signal:
+   neutrals carry structure, accents carry state. Never rely on color alone -
+   pair every semantic color with an icon + text label.
+   =========================================================================== */
+
+:root {
+  --theme-hue: 155;
+  --data-hue: 155;
+  --reading-tone: 78% 74%;
+  --data-color: hsl(var(--data-hue) var(--reading-tone));
+  /* --- Raw surfaces (darkest → lightest) ----------------------------------- */
+  --bg-app: #090e11;        /* app background, behind everything            */
+  --control-tone: 62% 65%;
+  --bg-panel: color-mix(in srgb, #101719 96%, var(--rx));      /* widget / panel fill                          */
+  --bg-panel-2: color-mix(in srgb, #141c20 96%, var(--rx));    /* nested fill, table stripes, inset wells      */
+  --bg-elevated: color-mix(in srgb, #1d282c 96%, var(--rx));   /* popovers, dropdowns, hover surfaces          */
+  --bg-input: #0a1014;      /* form field wells (recessed)                  */
+
+  /* --- Borders & dividers --------------------------------------------------- */
+  --border: #304044;        /* default 1px panel border                     */
+  --border-strong: #64747b; /* field boundary: 3.3:1 on --bg-input         */
+  --border-subtle: #202b30; /* hairline between rows                        */
+
+  /* --- Neutral text --------------------------------------------------------- */
+  --text-1: #e6edef;        /* primary text, values                         */
+  --text-2: #b6c4c8;        /* secondary text, labels                       */
+  /* --text-3 raised from #5f7488 (~3.8:1 on --bg-panel, fails WCAG AA) to
+     #93a0ad (~6.9:1, AA 4.5:1+). This is the one variable every section
+     label/overline/tertiary caption across the app reads from directly
+     (components mostly reference --text-3, not the --text-muted alias), so
+     raising it here is the single central fix rather than a per-view patch.
+     --state-idle also derives from --text-3 - the brighter idle-state icon
+     color is an acceptable side effect, not a regression. */
+  --text-3: #99aaaf;
+  --text-disabled: hsl(var(--theme-hue) 8% 32%); /* disabled, unavailable presets                */
+
+  /* --- Signal accents (the only saturated hues) ---------------------------- */
+  --rx: hsl(var(--theme-hue) var(--control-tone));            /* RX / active receive / live tuning            */
+  --rx-dim: hsl(var(--theme-hue) 39% 36%);        /* RX track / inactive accent                   */
+  --ok: #3ecf8e;            /* OK / TX READY / confirmed state              */
+  --ok-dim: #1f6b4b;
+  --warn: #f4a936;          /* warnings, pending, near-limit                */
+  --warn-dim: #7a571c;
+  --danger: #ff5a5a;        /* TX ACTIVE / errors / inhibited               */
+  --danger-dim: #7a2e2e;
+
+  /* --- Accent washes (12% over panel, for state-tinted backgrounds) -------- */
+  --rx-wash: color-mix(in srgb, var(--rx) 12%, transparent);
+  --ok-wash: rgba(62, 207, 142, 0.12);
+  --warn-wash: rgba(244, 169, 54, 0.12);
+  --danger-wash: rgba(255, 90, 90, 0.12);
+
+  /* --- Meter / data-viz ramp (waterfall, S-meter history) ------------------ */
+  --meter-floor: #0b2230;
+  --meter-low: var(--rx-dim);
+  --meter-mid: var(--rx);
+  --meter-high: #f4a936;
+  --meter-peak: #ff5a5a;
+
+  /* =========================================================================
+     Semantic aliases - author UI against these, not the raw values above.
+     ========================================================================= */
+  --surface-app: var(--bg-app);
+  --surface-card: var(--bg-panel);
+  --surface-inset: var(--bg-panel-2);
+  --surface-raised: var(--bg-elevated);
+  --surface-field: var(--bg-input);
+
+  --text-primary: var(--text-1);
+  --text-secondary: var(--text-2);
+  --text-muted: var(--text-3);
+  --text-on-accent: #06100c;   /* dark ink for use on bright accent fills    */
+
+  --accent: var(--rx);
+  --accent-track: var(--rx-dim);
+
+  --state-ok: var(--ok);
+  --state-warn: var(--warn);
+  --state-danger: var(--danger);
+  --state-idle: var(--text-3);
+
+  --focus-ring: var(--rx);
+}
+
+:root[data-mode="light"] {
+  color-scheme: light;
+  --reading-tone: 76% 18%;
+  --data-color: hsl(var(--data-hue) var(--reading-tone));
+  --rx: hsl(var(--theme-hue) var(--control-tone));
+  --rx-dim: hsl(var(--theme-hue) 36% 45%);
+  --text-on-accent: white;
+  --danger: #ac182a;
+  --warn: #814900;
+  --ok: #116642;
+  --bg-app: #c6cdcf;
+  --control-tone: 62% 20%;
+  --bg-panel: color-mix(in srgb, #dce1e1 97%, var(--rx));
+  --bg-panel-2: color-mix(in srgb, #d5dbdc 97%, var(--rx));
+  --bg-elevated: color-mix(in srgb, #cdd4d5 97%, var(--rx));
+  --bg-input: #e2e6e6;
+  --border: #a0abad;
+  --border-strong: #69787c;
+  --border-subtle: #b8c2c4;
+  --text-1: #202b30;
+  --text-2: #304047;
+  --text-3: #425258;
+  --text-disabled: hsl(var(--theme-hue) 13% 43%);
+}
+
+/* Original console palette from dev.138. */
+:root:not([data-mode="light"]):not([data-palette="custom"]) {
+  --control-tone: 76% 68%;
+  --reading-tone: var(--control-tone);
+  --bg-app: hsl(var(--theme-hue) 16% 3%);
+  --bg-panel: hsl(var(--theme-hue) 16% 6%);
+  --bg-panel-2: hsl(var(--theme-hue) 15% 9%);
+  --bg-elevated: hsl(var(--theme-hue) 15% 14%);
+  --bg-input: hsl(var(--theme-hue) 18% 4%);
+  --border: hsl(var(--theme-hue) 13% 19%);
+  --border-strong: hsl(var(--theme-hue) 11% 40%);
+  --border-subtle: hsl(var(--theme-hue) 12% 13%);
+  --text-1: hsl(var(--theme-hue) 15% 92%);
+  --text-2: hsl(var(--theme-hue) 12% 76%);
+  --text-3: hsl(var(--theme-hue) 9% 65%);
+}

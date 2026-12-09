@@ -1,0 +1,174 @@
+{
+  "legacy_head": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+  "license": "GPL-3.0-only",
+  "owner_authorized_reuse": true,
+  "files": [
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/aprs/afsk.go",
+      "source_sha256": "7b897f5f51bade1b998d76954a770728c589b123f8af5ae197a6088f87a3fe1e",
+      "destination": "aprs/afsk.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "2998013da8c641d737a61d669dfb158f5c07cd9e9131377dd1e8455ce59183a5"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/aprs/ax25.go",
+      "source_sha256": "8f3f30473816d50a7420ee66f2f74a10f0dcc6977b74b34b46618d36e6f08403",
+      "destination": "aprs/ax25.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "076ff1f939197cc6a96cd7fb9f59ba1f8898c89a1d9742e43fd7ad04abd1983e"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/aprs/hdlc.go",
+      "source_sha256": "ba187e3ea7850b381e13ed47c57149cd06bdd44d9a55be312b500ddfc5cd03ab",
+      "destination": "aprs/hdlc.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "d318af78dc5ccfe684852c87c69e2f1a366b13a4a32b0fb287cdb4798b1f617b"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/aprs/encode.go",
+      "source_sha256": "4fe6d7cadb0ccccbee677b3f36d38c01ecbcabfd075794b043ad8f4cf159996b",
+      "destination": "aprs/encode.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "d8d1230903bc37bebd55e61d30bf514c4a4560f68af4cea093347a7af6824272"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/aprs/parse.go",
+      "source_sha256": "7e7ca0ef81a40735bdbe4dd7c72d731b5d4d6609ca19d55c9d9f2423d64df6a8",
+      "destination": "aprs/parse.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "62f58d783dbea31b03ca856f45b2133f58ca457dc29f95246e25ebb4c6d829d4"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/aprs/codec_test.go",
+      "source_sha256": "11b91018ec7c493fb36f07525c9acb514662cd481cd74f89b5e49ee8e3c0c50f",
+      "destination": "aprs/codec_test.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "f9235f95fa579da847045589e06f19042c82390fd74b5dfb4a491eeb7324bfb0"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/cw/decode.go",
+      "source_sha256": "e2e21f19b6131054f5e510ff3cd104a6f7acfc8b32d6c6f8a8e2b48ef4a6790e",
+      "destination": "cw/decode.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "59a52da93d9ddb40c3c3cbdffceee6a5cf061c4061471011bb0d0a50f4d2e1ba"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/cw/morse.go",
+      "source_sha256": "11780ad41f9a3fc4dd7d2f5b11637abc356f95eaa0f1e467e53e72155377da9f",
+      "destination": "cw/morse.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "af52ae53f18f344c09f69e019da8077976ebab74623a6c8a9793b25a8e6b7ad8"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/sstv/encode.go",
+      "source_sha256": "7da15d6bb78cfd4ffcd56a36706ace65b5f07bf8720d175a2a7a9444d5052034",
+      "destination": "sstv/encode.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "5f292c0071c84bda14192b17dfd88ffddb9b016b0c504d272d7141c1bc160e36"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/sstv/decode.go",
+      "source_sha256": "f860cf82b9e602e7da50cbc2fbb096d2b936066e0a4d27c82bd7aa9701bfaf3b",
+      "destination": "sstv/decode.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "c1bd1e97d596c93af741e3d869cc854f05ad262efbd5fa1b3f3e78d214a8a139"
+    },
+    {
+      "source_project": "Yaesu-FT991a",
+      "source_path": "shack/modem/sstv/vis.go",
+      "source_sha256": "ba40ccc1728da7d3d39bf0561333b000ccd00ece090cfc1e8141bc573c590921",
+      "destination": "sstv/vis.go",
+      "changes": [
+        "SPDX GPL-3.0-only header",
+        "normalize long dashes to ASCII hyphens; retain source comments and algorithm",
+        "gofmt in new module"
+      ],
+      "destination_sha256": "fed4b60ecb8a757bd29c3d3c46a6bd923c6b4e85a385f24d29407ed9dd178d04"
+    }
+  ],
+  "excluded": [
+    "native audio",
+    "native serial/radio",
+    "modem registry",
+    "server",
+    "CAT/PTT"
+  ],
+  "source_project": "Yaesu-FT991a",
+  "new_module": "ft991a-webdeck/core",
+  "external_modules": [],
+  "production_algorithm_closure": {
+    "aprs": [
+      "afsk.go",
+      "ax25.go",
+      "hdlc.go",
+      "encode.go",
+      "parse.go"
+    ],
+    "cw": [
+      "decode.go",
+      "morse.go"
+    ],
+    "sstv": [
+      "encode.go",
+      "decode.go",
+      "vis.go"
+    ]
+  },
+  "new_adapters": [
+    "aprs/bridge.go",
+    "cw/bridge.go",
+    "engine.go",
+    "cmd/modem/main_js.go"
+  ],
+  "note": "Original source comments are retained; references to the old registry/server/audio describe their historical source context. Those packages are not imported here. GPL reuse authorized by owner; hardware gates remain unperformed."
+}

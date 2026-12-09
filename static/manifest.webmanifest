@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "WebDeck 991A",
+  "short_name": "WebDeck 991A",
+  "lang": "pl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0a0e13",
+  "background_color": "#0a0e13",
+  "icons": [
+    { "src": "/icons/webdeck-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/webdeck-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,1151 @@
+{
+  "schema_version": 1,
+  "status": "incomplete-no-release-closure-claim",
+  "build_inputs": {
+    "package_json_sha256": "9c8d4545055e8a408ccfd591d9346687055c163317acfc6663c0c0f8a4661e9b",
+    "pnpm_lock_sha256": "59cfa35c038755243eee546980b62ff6f33be14e09d2b2c3697e4a4088e31550",
+    "package_manager": "pnpm@9.12.0",
+    "declared_direct_build_packages": {
+      "@sveltejs/adapter-static": "4.0.1",
+      "@sveltejs/kit": "3.4.1",
+      "@sveltejs/vite-plugin-svelte": "7.3.2",
+      "@playwright/test": "1.65.1",
+      "@types/node": "25.9.3",
+      "svelte": "5.59.2",
+      "svelte-check": "4.7.8",
+      "typescript": "6.0.3",
+      "vite": "8.4.0",
+      "vitest": "5.1.2"
+    },
+    "lockfile": "pnpm-lock.yaml",
+    "node_modules_inventory": "not captured as exact resolved runtime graph",
+    "vite_chunk_dependency_map": "Production client dependency graph is captured below; it records a historical build and is not a fingerprint of this candidate.",
+    "vite_config_sha256": "d77d9551afadb26b11066473775bd36aecbc51b1e4f94c6fc0720dd5f207a57d",
+    "capture_dependency_set": "See javascript_client_bundle.bundled_third_party_packages; names/versions are derived from module IDs and installed package metadata; integrity pins are in pnpm-lock.yaml."
+  },
+  "generated_components": [
+    {
+      "name": "Go js/wasm modem",
+      "profile": "core/go.mod; GOOS=js GOARCH=wasm CGO_ENABLED=0 GOTOOLCHAIN=local",
+      "compiler": "go version go1.26.2 darwin/arm64",
+      "artifacts": [
+        {
+          "name": "modem.wasm",
+          "bytes": 4137039,
+          "sha256": "48157abe322159b3e70790d1aec39d26671e6a0f49c4e4a2f9264b019d0d8e22"
+        },
+        {
+          "name": "wasm_exec.js",
+          "bytes": 16992,
+          "sha256": "0c949f4996f9a89698e4b5c586de32249c3b69b7baadb64d220073cc04acba14"
+        },
+        {
+          "name": "GO-LICENSE.txt",
+          "bytes": 1453,
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ],
+      "runtime_source": "GOROOT/lib/wasm/wasm_exec.js",
+      "runtime_license_source": "GOROOT/../LICENSE (same installed Go package)",
+      "external_go_modules": [],
+      "status": "artifact hash pinned; SDK exact distribution/license closure and release binding pending",
+      "owner_code_rights_reference": "docs/legal/decision.md#lc09-owner-declaration-2026-12-05; covers owner-authored WebDeck code only",
+      "owner_rights_excludes": [
+        "Go SDK and standard library",
+        "GOROOT/lib/wasm/wasm_exec.js",
+        "third-party runtime components"
+      ]
+    },
+    {
+      "name": "FT8/FT4 WASI reactor",
+      "profile": "scripts/build-ftx.py; Zig wasm32-wasi reactor; see vendor/ftx/PROVENANCE.md",
+      "artifacts": [
+        {
+          "name": "static/ftx/codec.wasm",
+          "sha256": "f95a566de0b7331b5f8b84fbb24a4847c705d19180c8b1687c3dbf95b0005d56"
+        },
+        {
+          "name": "static/ftx/codec.js",
+          "sha256": "c157919ba1d178542075a980493253ce659182aad7a0df0fac62856734b5c0e5"
+        }
+      ],
+      "licenses": [
+        "GPL-3.0-only project bridge",
+        "MIT ft8_lib",
+        "BSD-3-Clause KISS FFT",
+        "WASI SDK runtime components; individual license files in static/licenses"
+      ],
+      "status": "source-mapped; transitive Zig/WASI SDK source sections, headers and distribution obligations remain open",
+      "direct_source_evidence": "vendor/ftx/PROVENANCE.md"
+    }
+  ],
+  "excluded_or_unresolved": [
+    "base browser/platform libraries and candidate-specific toolchain binding",
+    "Go SDK distribution source inventory and license delivery for the exact candidate; owner declaration covers only project-authored Go source",
+    "transitive Zig/WASI headers, retained-section license obligations, SDK source offer and notices for the exact candidate"
+  ],
+  "distribution_gate": "blocked until exact closure, attribution, source archive and notices are bound to a specific build",
+  "javascript_client_bundle": {
+    "capture_method": "Vite/Rolldown production client generateBundle hook; module IDs grouped by installed package; local paths intentionally omitted",
+    "capture_result": "client-bundle module graph captured; not equivalent to deployed build fingerprint",
+    "module_count_total": 388,
+    "bundled_third_party_packages": [
+      {
+        "name": "@sveltejs/kit",
+        "version": "3.4.1",
+        "declared_license": "MIT",
+        "package_source": "pnpm-lock.yaml resolved package; pnpm content-addressed store",
+        "bundled_module_count": 53,
+        "bundled_modules": [
+          {
+            "path": "src/exports/index.js",
+            "sha256": "6c0e012056c8e927f7b6184ee4859faaa306187aa2c304fdf19c58bdb8e7411c"
+          },
+          {
+            "path": "src/exports/internal/client.js",
+            "sha256": "c0ecaf51a778a9acc52cb380abddbaf5a686bf550ddaa27c26fe156943b2bf22"
+          },
+          {
+            "path": "src/exports/internal/index.js",
+            "sha256": "fef89b1635d34d300666962e1c1e18f4cae601eff414f4b6d02d2eb76f1c87f1"
+          },
+          {
+            "path": "src/exports/internal/shared.js",
+            "sha256": "4cc37044912e87c4ebf07582c6bdac4d908df458ce67d9aaaa6f5ff72725e167"
+          },
+          {
+            "path": "src/exports/url.js",
+            "sha256": "a7b87f2cd1ff8cdea3c75c2809a29d5f0adb4985c3608c1045a6f327d79df296"
+          },
+          {
+            "path": "src/messages/client-errors.js",
+            "sha256": "be3fc10628a8d9f32df12272d98db2f8d5abfd21d09762958e955683c017bef0"
+          },
+          {
+            "path": "src/messages/client-warnings.js",
+            "sha256": "c8710c184f82611170d498e2f279484c35188a141b8b54e3e3a26923c28792b4"
+          },
+          {
+            "path": "src/messages/internal/server.js",
+            "sha256": "a01519aab27b921115006610fac9ed115eed532e99b0a177d948ce41bb234ee0"
+          },
+          {
+            "path": "src/messages/internal/shared.js",
+            "sha256": "8a99ef43e17e8b1bbb3c93ff7c2efdaff31f60b9833a6a52360b03f2aaf276f9"
+          },
+          {
+            "path": "src/messages/server-errors.js",
+            "sha256": "bbc5f6bdf19a8c2f97c347af72067d0836206e9ef9c7dd6bfe526a8b1f476481"
+          },
+          {
+            "path": "src/messages/shared-errors.js",
+            "sha256": "f53cda524cb74b4fbb269fd89ded3a0372ec674b7556f1298f8a426b45776712"
+          },
+          {
+            "path": "src/messages/shared-warnings.js",
+            "sha256": "769cd335cf6dd548e2bb7c30f82de30cfd7959526cac28500afba2ac815a24d8"
+          },
+          {
+            "path": "src/pathname.js",
+            "sha256": "6ed52ff17a7c2199de9ea987bbaf95afd468906034eb66b84c37217993bffa27"
+          },
+          {
+            "path": "src/runtime/app/env/client.js",
+            "sha256": "11ba9999a43c43659a36f1bf299b03d4c7612bea8a308b239d647d8c8c3a7607"
+          },
+          {
+            "path": "src/runtime/app/env/index.js",
+            "sha256": "0586be1cc68e4d14fc7518d7fc84aa4c03324dccb12150ac7e683a5d76cfb9b6"
+          },
+          {
+            "path": "src/runtime/app/internal/transport.js",
+            "sha256": "3c098e22161cec10de79f3fccbceebb3c2472f8fb0834cc8fedf99a4bb7c9689"
+          },
+          {
+            "path": "src/runtime/app/navigation/client.js",
+            "sha256": "da26d37897971139640f4800bbc408dcafb369f094a478aaa29dbab0a8d63781"
+          },
+          {
+            "path": "src/runtime/app/navigation/index.js",
+            "sha256": "0aa89c82ca5bdc6d5fde00bd2bed5f126ed0dea644e6a2225fcada6e5ab2f283"
+          },
+          {
+            "path": "src/runtime/app/paths/client.js",
+            "sha256": "c79089702de431fa300efec501abfe40327e49574e9e36e2b7e109500631f91b"
+          },
+          {
+            "path": "src/runtime/app/paths/internal/client.js",
+            "sha256": "e80f41ada647b57c6081d373222c0d669423f851e8fa3386869986a88b0f8e47"
+          },
+          {
+            "path": "src/runtime/app/state/client.svelte.js",
+            "sha256": "a216a4c1767de5fcbf9cba0d7283e3868a1a34d343abdf0bd4bcc52c609edfca"
+          },
+          {
+            "path": "src/runtime/app/state/index.js",
+            "sha256": "f6926459819824bce4600ea531bb8eeee7ffd69bff54145f2d1cc5168c9b455d"
+          },
+          {
+            "path": "src/runtime/client/client-entry.js",
+            "sha256": "867e90cedfb33a0e3e87eb30406a8d40c0acc10d529dbdab55d9418f13083291"
+          },
+          {
+            "path": "src/runtime/client/client.js",
+            "sha256": "56488071aa724a45a6c6914dd9d8b0b63e7cd144f2ddfd01bee914569a5c4463"
+          },
+          {
+            "path": "src/runtime/client/constants.js",
+            "sha256": "0588003b0bfdc9bab2da4670d5a0dc1bcf5c9929903f96906fbc00b24acd0607"
+          },
+          {
+            "path": "src/runtime/client/entry.js",
+            "sha256": "91fc55c3b9ddadc17d9dc675ba3dbac098a4cbdf1027c23ef29ebc068aae947c"
+          },
+          {
+            "path": "src/runtime/client/fetcher.js",
+            "sha256": "332cab2ab1ceca16c11a7f7241c4f65538b9b1c343f3329f200e2a13bd7a7e99"
+          },
+          {
+            "path": "src/runtime/client/focus.js",
+            "sha256": "1551fc3928d11b72038c638ccadaa725255564658ac108d17de24aa81dba11d8"
+          },
+          {
+            "path": "src/runtime/client/ndjson.js",
+            "sha256": "ac66a8764aedee470a638ebbf979be6623029d311b29877c662e1eaaf7abed54"
+          },
+          {
+            "path": "src/runtime/client/parse.js",
+            "sha256": "4edc740c7dc503a7e790b9969c7b9548985c4e41b2c8ad6ee67d2781ad5571cd"
+          },
+          {
+            "path": "src/runtime/client/payload.js",
+            "sha256": "dd91b6a6bf1ff4088aec46253df96eebaed29a327b187f36b9ea1fe94dd1f46b"
+          },
+          {
+            "path": "src/runtime/client/scroll.js",
+            "sha256": "43b402cc50247c53214dbff34e0d77e5f6cc3a5ed74665dd97736e3a21cc2a11"
+          },
+          {
+            "path": "src/runtime/client/session-storage.js",
+            "sha256": "c718b4e56a8ebf9ec48612d505b72fca1807caa6e992aba108b72ebbe06a5464"
+          },
+          {
+            "path": "src/runtime/client/snapshots.js",
+            "sha256": "41679b128d6ad70df7c724969499876c8c44187b94f9783266ba16763c6a806a"
+          },
+          {
+            "path": "src/runtime/client/stream.js",
+            "sha256": "8c5d132fbfbd5dc2a5c4a8e220971033b440bf709cc9737cf86f570129ab9308"
+          },
+          {
+            "path": "src/runtime/client/utils.js",
+            "sha256": "37ad106adec7a20b7e0754b7ab3bbf15b8b4f40e672b53f4bb2a34c03d54e928"
+          },
+          {
+            "path": "src/runtime/components/error.svelte",
+            "sha256": "adf7705fef0e1ef1a07a3228c10efb8779bb355a6e83657b5c4ddcc82a2d207a"
+          },
+          {
+            "path": "src/runtime/components/root.svelte",
+            "sha256": "26acca1c521c771906deea7475985544445cccb6ee0d2a150a68ed6fc6d5fad9"
+          },
+          {
+            "path": "src/runtime/error-chain.js",
+            "sha256": "742817dc113fe1d0d3a52d09135778f32d2a6bbed4a223bed910664fc8f24b0e"
+          },
+          {
+            "path": "src/runtime/pathname.js",
+            "sha256": "46e7e9669c6b7c2451bca69c30988a7ebc5690b270491b2bab83ad18089d7fe7"
+          },
+          {
+            "path": "src/runtime/props.svelte.js",
+            "sha256": "57048ecd4e07d55e7a6295c74132a5e7227fadc98128c1c1d9e8d766f86f1991"
+          },
+          {
+            "path": "src/runtime/shared.js",
+            "sha256": "d60830c41113e99d6543ffbfc6bb3e39cd0b9b8ced1ac111486b8e9be0964c2f"
+          },
+          {
+            "path": "src/runtime/utils.js",
+            "sha256": "5fac7056ebe3c06a4f91e9966da4cc79eb8c0c622af5326408f45d4e7b241134"
+          },
+          {
+            "path": "src/telemetry.js",
+            "sha256": "6e8f176603b2b23cd5a888c6093fe3b9d11fa54cb4ad1880d72365784fc0c84a"
+          },
+          {
+            "path": "src/utils/error.js",
+            "sha256": "d182c28f26c233620a37b00b4bd1bb5d4209df2f631a08f3c99872a1827d1271"
+          },
+          {
+            "path": "src/utils/exports.js",
+            "sha256": "789c6473458109b03c5c9ab4bc50d1643deafb134266e11ef0e531390145328b"
+          },
+          {
+            "path": "src/utils/format.js",
+            "sha256": "be2da35b8df939d2d0ea4c549c8559f4f8d992c053a63f8a3cd7aeaaaec72449"
+          },
+          {
+            "path": "src/utils/functions.js",
+            "sha256": "c3e98099b725d7e3454b0ef06ec3c811bfd55f9b061eebd4199089653fbbaf08"
+          },
+          {
+            "path": "src/utils/hash.js",
+            "sha256": "00e4855da9edec4a2401bccea385992cf79a908183d7beb6a4c92fce92f1a5f1"
+          },
+          {
+            "path": "src/utils/regex.js",
+            "sha256": "c774c8a3b3b246011d9d03c744eb2f2ff54f7d5da38cf937511f8b3144844717"
+          },
+          {
+            "path": "src/utils/routing.js",
+            "sha256": "f0bc70bf71f637fc1ca50eeccce9ef3bfa38548dd481d9eeaf85f0714e195fcc"
+          },
+          {
+            "path": "src/utils/url.js",
+            "sha256": "7814f1cbe3694e3398956b01347cc75a9a289e717821b6d8d1c3323a00be53cd"
+          },
+          {
+            "path": "src/version.js",
+            "sha256": "99907695edaea6e34eaf5d246ce68a131fce1322dc3b4988a3281cf40aac712b"
+          }
+        ],
+        "license_notice_files": [
+          {
+            "filename": "LICENSE",
+            "sha256": "ac6ecdc526c9e6aec1db76f0e8dfe344d792380e974686476e7c512152ae2636"
+          }
+        ],
+        "notice_status": "local-license-text-hash-recorded"
+      },
+      {
+        "name": "clsx",
+        "version": "2.1.1",
+        "declared_license": "MIT",
+        "package_source": "pnpm-lock.yaml resolved package; pnpm content-addressed store",
+        "bundled_module_count": 1,
+        "bundled_modules": [
+          {
+            "path": "dist/clsx.mjs",
+            "sha256": "d949e5cdbfebc76a6642b1901095e900fc3f2262d8dc0373aa44850a9bc75522"
+          }
+        ],
+        "license_notice_files": [
+          {
+            "filename": "license",
+            "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+          }
+        ],
+        "notice_status": "local-license-text-hash-recorded"
+      },
+      {
+        "name": "devalue",
+        "version": "5.9.4",
+        "declared_license": "MIT",
+        "package_source": "pnpm-lock.yaml resolved package; pnpm content-addressed store",
+        "bundled_module_count": 8,
+        "bundled_modules": [
+          {
+            "path": "index.js",
+            "sha256": "08efcbd1b17d2010ea2befcdc72ca801d51cc8f496b251d4018b6ef28a5290ef"
+          },
+          {
+            "path": "src/base64.js",
+            "sha256": "2e86558c043cf82d9e2000ac1f2dc00fcc63902a385ed70355a57cc90a46f338"
+          },
+          {
+            "path": "src/constants.js",
+            "sha256": "caefdf560562338ffdcb9ee1ba41c604e3d37861317cc6c00eb1a724b18920d8"
+          },
+          {
+            "path": "src/operations.js",
+            "sha256": "157b82c62cd49beb1ba674e3c7027837eeab47fe4f234e7fc00d6ae7286b46c6"
+          },
+          {
+            "path": "src/parse.js",
+            "sha256": "315f8016d2f3abf01ed223d261544e43a3a87c43e0840c98b6bc8650ecbdbcd1"
+          },
+          {
+            "path": "src/stringify.js",
+            "sha256": "190563a946972b4720bdd728ea91088e77d26c43c9590649404f7ee83f00a08e"
+          },
+          {
+            "path": "src/uneval.js",
+            "sha256": "46745e96347329349b5b28bcfa6ab38546b006d07f60e408f040024bc884d396"
+          },
+          {
+            "path": "src/utils.js",
+            "sha256": "69eca9e5b54375c9f7470758d032f5231e9a99831407332d63a1a15c59e7b274"
+          }
+        ],
+        "license_notice_files": [
+          {
+            "filename": "LICENSE",
+            "sha256": "e399db7e952e45cae84f1b53d72ba8dbad2daaa7ab8cd1f0ab72fea5ab73b225"
+          }
+        ],
+        "notice_status": "local-license-text-hash-recorded"
+      },
+      {
+        "name": "esm-env",
+        "version": "1.2.2",
+        "declared_license": "MIT",
+        "package_source": "pnpm-lock.yaml resolved package; pnpm content-addressed store",
+        "bundled_module_count": 3,
+        "bundled_modules": [
+          {
+            "path": "false.js",
+            "sha256": "187aea5dbf198bf211cc9d099aa500f9119eef33eae6303e5fbe43f901c0e5e1"
+          },
+          {
+            "path": "index.js",
+            "sha256": "3a08611ecddf9a951bf6db388428f894a50a87a243f8811b43a92e332cd9d5a1"
+          },
+          {
+            "path": "true.js",
+            "sha256": "1f09e0f9cdf221279401eb3fdf83e6b411c46981b27ebb2451460009d7f1e429"
+          }
+        ],
+        "license_notice_files": [
+          {
+            "filename": "LICENSE",
+            "sha256": "6df5276ee7531fcc5446f19082c12e77bb6c5f081fd2b6d6cf88180a5ee36acd"
+          }
+        ],
+        "notice_status": "local-license-text-hash-recorded"
+      },
+      {
+        "name": "svelte",
+        "version": "5.59.2",
+        "declared_license": "MIT",
+        "package_source": "pnpm-lock.yaml resolved package; pnpm content-addressed store",
+        "bundled_module_count": 105,
+        "bundled_modules": [
+          {
+            "path": "src/attachments/index.js",
+            "sha256": "fa3e61d5d56834da6c261cc179e4ca67e1b363026505c7f20ffef6ac8bff69ce"
+          },
+          {
+            "path": "src/constants.js",
+            "sha256": "768874308c71cca8a27f9469788e9d3589bb413dbb6833acdc067dd3b3839f54"
+          },
+          {
+            "path": "src/escaping.js",
+            "sha256": "5f15dd885f983a9b8212d103dbfe5b9c8e66896618b5e67e10a7c7fde3da9eb9"
+          },
+          {
+            "path": "src/index-client.js",
+            "sha256": "99f15974b3057f99564eb20c02e12caf3a7554921499b431f2b6b35eb93a312d"
+          },
+          {
+            "path": "src/internal/client/constants.js",
+            "sha256": "33c2d93a62f1b12cb312518672a2431be5025d1cb295982b4d746721157319c6"
+          },
+          {
+            "path": "src/internal/client/context.js",
+            "sha256": "cacd54b36ebdbe6eacdea90e2b22620fd6de2cf39b8ace8a5412170fe387cca1"
+          },
+          {
+            "path": "src/internal/client/custom-renderer/containers.js",
+            "sha256": "7dea6cd8430f75a4b57e6bb70813f955fee213c1255e98d846aa79e5f018a248"
+          },
+          {
+            "path": "src/internal/client/custom-renderer/cross.js",
+            "sha256": "ff041214183650dbd4720b7fd3559ca66927dfb6d0f62a6e4b3de2f6ee728f66"
+          },
+          {
+            "path": "src/internal/client/custom-renderer/state.js",
+            "sha256": "f0bc56517656dab67b3bab7481583df4d72a896658bbfb32d764c585feb798d2"
+          },
+          {
+            "path": "src/internal/client/dev/assign.js",
+            "sha256": "90c689bd8654f6cd197a40a94e1e0c766d2dea771f1ee4efeb2d57544024f86f"
+          },
+          {
+            "path": "src/internal/client/dev/console-log.js",
+            "sha256": "31d8638bfdd8ec0189c5a89f48f07d9ccaff95416e4e10421a4d73690914b366"
+          },
+          {
+            "path": "src/internal/client/dev/css.js",
+            "sha256": "7bdc4e594afa17ea6c53d02ae68f3ff53624f4571c920cade6ae3029452cfe4a"
+          },
+          {
+            "path": "src/internal/client/dev/debug.js",
+            "sha256": "c7df8d7a563025460b35f75eaa97d2f4c20a63492bc47818738b71959a4de42f"
+          },
+          {
+            "path": "src/internal/client/dev/elements.js",
+            "sha256": "d77487cd3c277adad30ce4ba0d36a6ed0eb49e849f487d82defb980f3cfe3777"
+          },
+          {
+            "path": "src/internal/client/dev/equality.js",
+            "sha256": "1ef3595aee1d9a929d47e018f710568a7da0bc1e09eb4493a85bd15e53c97992"
+          },
+          {
+            "path": "src/internal/client/dev/hmr.js",
+            "sha256": "04ff3dd3a14baac84b1523462ee3628e7dad4ed13d481ae94815be10ec8dadff"
+          },
+          {
+            "path": "src/internal/client/dev/inspect.js",
+            "sha256": "c836cb68ae8c62c5f29e9e5364e66fe966ae347c3c479f191850745ae60bd96d"
+          },
+          {
+            "path": "src/internal/client/dev/legacy.js",
+            "sha256": "82269e83a2f3073741abebc6e8142cc3e3185944d316d5f266deac42a0d88cfe"
+          },
+          {
+            "path": "src/internal/client/dev/ownership.js",
+            "sha256": "b1bfd9da0294d6b9504141eed2b0eb1114b146d61f1e663451f348a0638d0f00"
+          },
+          {
+            "path": "src/internal/client/dev/tracing.js",
+            "sha256": "c2bff38bdd83d2ff1b2ba589c5b411626f9130236fb6ce357fdfd2e394b5a1b6"
+          },
+          {
+            "path": "src/internal/client/dev/validation.js",
+            "sha256": "dcdb7e55e24794fc8180fb17f94a4897c2fa2ae4d043c203a48a39a98a846754"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/async.js",
+            "sha256": "21c5405c5360446ee907a4e07903530feb5ce4f850499cf2bc7f477a808e8698"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/await.js",
+            "sha256": "f14beca1ee2ebb8f884427d5c53775abda37f6f8e254b7b393214e454cd73d1d"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/boundary.js",
+            "sha256": "f61f9ea37a33483568ea1f6612e1d0d2bfda5557af308817d31be8838583a785"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/branches.js",
+            "sha256": "586b161344d25ee13457bfb68809392f8486a9df58668eaa5b462a18d58161e1"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/css-props.js",
+            "sha256": "8d1002cd926d6317d6c2c32a954e9ebc3abb038953866373f49e2d9ea3db2515"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/each.js",
+            "sha256": "6743362ebb442f2d8d6b5ee2b3998a4b30b15ea2f7a5dabac5360687a7a78420"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/html.js",
+            "sha256": "133e590cefa85297ef4ed69370eda9cf61fca46c790fc021e184e1d0f38555bd"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/if.js",
+            "sha256": "451a5e1d2633bf2c2bce6def8dbda815415205050ef8931d2c7ca4c93a23e86a"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/key.js",
+            "sha256": "9a76c14bf72d0412906b2fafaec99901171563b21a7f8dbdbe619ad4e2fdc1cb"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/slot.js",
+            "sha256": "596221269743fa23835e771284f524ff708cda8693d17bd60d620d36d00c4f70"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/snippet.js",
+            "sha256": "880a331c61f211b1e8628f30ae89c6d34dfa6265ef61363930d34d246eee2826"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/svelte-component.js",
+            "sha256": "3411ad831916b80167523d3b38f414ef4ec4d59d1e070649cb02203d986469f9"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/svelte-element.js",
+            "sha256": "3327dd0a187570763ad407f968bd7d89317cce55894dc3e52f4d0f93089e36ff"
+          },
+          {
+            "path": "src/internal/client/dom/blocks/svelte-head.js",
+            "sha256": "82bc46e7fffc056d4c13bd2fe8dcf02ba5da14580133c69dc86e85f9472dc24a"
+          },
+          {
+            "path": "src/internal/client/dom/css.js",
+            "sha256": "1aaeef40b1cd2e7c03c3b8d8c507ca0c458ce75ea259eb7f94757c47c7e186d1"
+          },
+          {
+            "path": "src/internal/client/dom/elements/actions.js",
+            "sha256": "c228f0879250bd3670917a4d6a6d05c7bbba22abf97244e4c5dc4e16df8f7693"
+          },
+          {
+            "path": "src/internal/client/dom/elements/attachments.js",
+            "sha256": "7c6523cef1e6be580279ce810a881c4a87f206fe71c08ee40a84b31224b4bb70"
+          },
+          {
+            "path": "src/internal/client/dom/elements/attributes.js",
+            "sha256": "c3c8886b6c2532710442e822b4732804d7eb824a298338bd1c7f30f497e3d685"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/document.js",
+            "sha256": "54793b8b4de416c5655263a5b32473dd209d7ed9b0e75ae08dac8cd9acafe8b4"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/input.js",
+            "sha256": "9bdc889385ea784e5a28628373d2a64694d65223d5ca8c5f3587b5d9574e4106"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/media.js",
+            "sha256": "e89d8fab7f093b9f2e43937246cca9443a65dd98b4f0c29b23b27d66a7dac46b"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/navigator.js",
+            "sha256": "9244cb2f5dd9b583d4ef8274e163adcb50b22408d53314a360c8f32a93df4a5b"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/props.js",
+            "sha256": "09367eb44ff377d7f388222ef08d9ee1c33ed6f0241f8e6539ba577f4845f143"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/select.js",
+            "sha256": "09cc6c1b9d9056c4d95bd25371fcbf88542822069e74c54b349ce38f08b32ae5"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/shared.js",
+            "sha256": "9b2aa3fffe1bac8b84f1c230956a32a5c0ddc5aa68af625c32bfc73736378955"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/size.js",
+            "sha256": "e23fc5b0a399eeb1b017615607ea78373955e55d321fb96c811ace8f84d2dc3d"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/this.js",
+            "sha256": "6ffe829e3b369fde90c2d494aefe943aaa83feb968fa32cc45fbae302e786cc3"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/universal.js",
+            "sha256": "23f664c4a093891d39c3ea7ea3be8410d637c441b9b63e6818e0f1bcc151d781"
+          },
+          {
+            "path": "src/internal/client/dom/elements/bindings/window.js",
+            "sha256": "83e943a9c6e5e23363fbf226b39fb914dca7ef6aaadac64ccc16042a01c4c43d"
+          },
+          {
+            "path": "src/internal/client/dom/elements/class.js",
+            "sha256": "bcff592b8b556e92feb502b9620c91002de13a512883ff7ecca4b01565855bbf"
+          },
+          {
+            "path": "src/internal/client/dom/elements/custom-element.js",
+            "sha256": "d1b82447d2e6e17bf86d15a85d579369a038d1849f701852b5b93499e6dc91e2"
+          },
+          {
+            "path": "src/internal/client/dom/elements/customizable-select.js",
+            "sha256": "a0f3ec295dca70a7789e171c9e08f20db8866688fc154cf447421a65b8c57e27"
+          },
+          {
+            "path": "src/internal/client/dom/elements/events.js",
+            "sha256": "48a2fef6ba68a8705470ce042c4af26e0afc0f46668110d9d763428ec188dc59"
+          },
+          {
+            "path": "src/internal/client/dom/elements/misc.js",
+            "sha256": "c77e1d3fd4abd38f4559ad2f17eefd0381b474c61084b918bbce9ea2ffebde03"
+          },
+          {
+            "path": "src/internal/client/dom/elements/style.js",
+            "sha256": "d3daa4520ed6b922a49d32e230da4cf16504007a47a369cb0d93e89073f3a61b"
+          },
+          {
+            "path": "src/internal/client/dom/elements/transitions.js",
+            "sha256": "de4b04e62e29796a5eb5273aca0cd96bda0ae9c5b287c563c783eb98d3bb239b"
+          },
+          {
+            "path": "src/internal/client/dom/hydration.js",
+            "sha256": "de8fae3b5784a0bcf03a373db69d5f07833fce95226484cba237334e71325fe4"
+          },
+          {
+            "path": "src/internal/client/dom/legacy/event-modifiers.js",
+            "sha256": "1586c18b35c9523ecbc5f4bf170547ccc07e2078eb432f727321b93ee60d7644"
+          },
+          {
+            "path": "src/internal/client/dom/legacy/lifecycle.js",
+            "sha256": "c5d3fbdb3b5ffc5a8a935b74327e02ddd41b7cd6e1ec02bd15e3039903ca5fc7"
+          },
+          {
+            "path": "src/internal/client/dom/legacy/misc.js",
+            "sha256": "724decb934defca4396b8b526485d0651a81801a8a4af152ec58d4a3ab278f8d"
+          },
+          {
+            "path": "src/internal/client/dom/operations.js",
+            "sha256": "20b4bea7849985ebb0ec6fec2ce189438fba389e625e07e3c56762673cd27a62"
+          },
+          {
+            "path": "src/internal/client/dom/reconciler.js",
+            "sha256": "04279bcfd5d10a34c50c63bc25a86d282cc176edd97ff03803a4d16a9f97f432"
+          },
+          {
+            "path": "src/internal/client/dom/task.js",
+            "sha256": "e429d36e2da31f9e28824004e16c05d8f7626f8d0961d56dd9ce0851d67551ae"
+          },
+          {
+            "path": "src/internal/client/dom/template.js",
+            "sha256": "dff922cd26a16f7e3e5e9591bfd846094026dc91bfaddfc715adea633d531140"
+          },
+          {
+            "path": "src/internal/client/error-handling.js",
+            "sha256": "d344bd5babc96abc771af2ca0005fd4b6ed85be55c981c37fafe1aa095af3bab"
+          },
+          {
+            "path": "src/internal/client/errors.js",
+            "sha256": "23ee8cef0ed3a762d41884acacb405813751c7048f0c45826602ee7721c6c9fa"
+          },
+          {
+            "path": "src/internal/client/hydratable.js",
+            "sha256": "7b6cd3e6bc513b99328086f6af5cc9e2685b956b61ada9330d77aba0107a6938"
+          },
+          {
+            "path": "src/internal/client/index.js",
+            "sha256": "3530eb47f04ac4847e96dbf9a66255eeda01c152d37d841c094d7b5e7cfe4bc8"
+          },
+          {
+            "path": "src/internal/client/legacy.js",
+            "sha256": "c297f8f5f11faf93c50e588b0f3e4ca4bb70c738a000c4931f9e990bbd08b88c"
+          },
+          {
+            "path": "src/internal/client/loop.js",
+            "sha256": "f74396b64272045b3c80e77ecf10a9f03d9ade17217f44cc48b253379afebf0d"
+          },
+          {
+            "path": "src/internal/client/proxy.js",
+            "sha256": "46d29177b821382c45d3ac5bf230b9b93ccf0ce38842b0e3ac7cecc0bd4b8fe4"
+          },
+          {
+            "path": "src/internal/client/reactivity/async.js",
+            "sha256": "4d6aa5d7be539ab5145deededd29ce82107111da5a808290f719399daa9d3533"
+          },
+          {
+            "path": "src/internal/client/reactivity/batch.js",
+            "sha256": "cd18242fb9177bb6326712ee48bfc2bc74a892e1bfec19fa46549d4da7c79310"
+          },
+          {
+            "path": "src/internal/client/reactivity/deriveds.js",
+            "sha256": "07ee2d1aabf68b1f87464f22db8361296834ee3ccbd0146b31dc2cf022d417a9"
+          },
+          {
+            "path": "src/internal/client/reactivity/effects.js",
+            "sha256": "3de91c5d56964f2d152cab5a789b96cb8ccc90fd8fc33b5645d1e3c43c321c11"
+          },
+          {
+            "path": "src/internal/client/reactivity/equality.js",
+            "sha256": "159b0ec69b458772bff9dcbfda36754f591abbb5e82af27515dab8a9b033b056"
+          },
+          {
+            "path": "src/internal/client/reactivity/props.js",
+            "sha256": "8c2c07f4464f2d57272dc142ce74e3cfa3f5d2e6cdb2c67055945f96173df0a4"
+          },
+          {
+            "path": "src/internal/client/reactivity/sources.js",
+            "sha256": "1fffba9cb40511a496d3e44ccdc63adbe07e52eac337db920038f995d8378287"
+          },
+          {
+            "path": "src/internal/client/reactivity/status.js",
+            "sha256": "ab9d1482ca4e7240713da3237a0764d8372fcfef5282140128f26619efadbbbe"
+          },
+          {
+            "path": "src/internal/client/reactivity/store.js",
+            "sha256": "c4a2a66b9dedb2a0572f203576ebcbf89b407aadc64ad55221b043b072791004"
+          },
+          {
+            "path": "src/internal/client/render.js",
+            "sha256": "79e18d1cdd1c2ad2a1ee8c8ce0166ecec61f33d767c2a30fea3709a9ed56aa42"
+          },
+          {
+            "path": "src/internal/client/runtime.js",
+            "sha256": "c0408e57db23960e6f2e392e0cc8195b20a7498d2073629daa027b5da02488e6"
+          },
+          {
+            "path": "src/internal/client/timing.js",
+            "sha256": "fae8ab9442e913b184e1b23e071826ba6b28ec63ca9763595c2af5207eda7d09"
+          },
+          {
+            "path": "src/internal/client/validate.js",
+            "sha256": "a505c9bbf4254f225632c829bc8d0aec08342d363195121d99ea77d75b7762ec"
+          },
+          {
+            "path": "src/internal/client/warnings.js",
+            "sha256": "9c7221cdd177a1faaad1f772cf66717cfd30c83490fda2491b806e7779c2a7ca"
+          },
+          {
+            "path": "src/internal/disclose-version.js",
+            "sha256": "e2f891e189608aba0df0ad732b884c1efcb90f09b6594cfb11b9ddc39f380174"
+          },
+          {
+            "path": "src/internal/flags/index.js",
+            "sha256": "6c2eab4eae9d55ed78cae3eb0e45bfafb3b3904588b546e1eac8c759d39a5863"
+          },
+          {
+            "path": "src/internal/flags/legacy.js",
+            "sha256": "9357eaaaed84f5c5952e0db0c335218dd7b1545dafc12b9069546072093a42ce"
+          },
+          {
+            "path": "src/internal/init-operations.js",
+            "sha256": "911c5fa95e4258f842bdb8ace4e9106dd6336ae5daab2d354825466d66ccb849"
+          },
+          {
+            "path": "src/internal/shared/attributes.js",
+            "sha256": "c2d87d8265614027e0ee8317a4e6c7f64a827664d17882eefdfe7fe81a4114ea"
+          },
+          {
+            "path": "src/internal/shared/clone.js",
+            "sha256": "cb2cc695bd829180b3cabdc430f71235aeb7c7c591328c25bf5d5824e22be6c4"
+          },
+          {
+            "path": "src/internal/shared/context.js",
+            "sha256": "fa80f9b0bb062437d45963012a1e8551af9e9b0d61eb51402d0a0a65187889fe"
+          },
+          {
+            "path": "src/internal/shared/dev.js",
+            "sha256": "9a6184b11d08964c4fd61118c8b213474baf617830cc7baf77ecae86859b87a5"
+          },
+          {
+            "path": "src/internal/shared/errors.js",
+            "sha256": "6fe296c26eaf7908b2033d7df011f051097495a04b1e9ad5e5b82514933592e0"
+          },
+          {
+            "path": "src/internal/shared/utils.js",
+            "sha256": "225a79a475d9c96fd38d044f63902c4b971b5464aa33467509327fcae7ef16ff"
+          },
+          {
+            "path": "src/internal/shared/validate.js",
+            "sha256": "fc3222683fcf98a17b4138b53ef12b6926d97ab1530127ca2cbf7f0732186a30"
+          },
+          {
+            "path": "src/internal/shared/warnings.js",
+            "sha256": "af3fb78d28b5aa427d738ccc513559de7699d2be11e3ffb2ed98e250173ce940"
+          },
+          {
+            "path": "src/legacy/legacy-client.js",
+            "sha256": "042af7be9fb74b022a90bfa5acec4251cde2f1aab12a6474bfe6d535694ea529"
+          },
+          {
+            "path": "src/reactivity/create-subscriber.js",
+            "sha256": "3dd5504b4e1822ff3e5eb5aeb47d791be35a0d798708e728ddc73cc6d0c028f1"
+          },
+          {
+            "path": "src/store/index-client.js",
+            "sha256": "d9d942a8882d9dd442b3d3fbc18e55e682461ec9784b8dff205c8135db2f8b4d"
+          },
+          {
+            "path": "src/store/shared/index.js",
+            "sha256": "193ee05b45c970870d171ffd4a978ffffe0571098d8d23278f28d68a53a9c9e1"
+          },
+          {
+            "path": "src/store/utils.js",
+            "sha256": "3d68c108c09e63aa94c343142ae30ea1d7e05775fe45d1d4c9ae823ef5bc7e9a"
+          },
+          {
+            "path": "src/utils.js",
+            "sha256": "1dfabb5beaa255fb949653afa14016085d0e99d04a194655fd0e192dbb967d6d"
+          },
+          {
+            "path": "src/version.js",
+            "sha256": "0a69982df91359a04bd90115807bfd5943377e64b928b9e0ad9523357dffe7b2"
+          }
+        ],
+        "license_notice_files": [
+          {
+            "filename": "LICENSE.md",
+            "sha256": "ed402323cd03e1bd096ad620548e05437207069df96272e2d9a98276aa443533"
+          }
+        ],
+        "notice_status": "local-license-text-hash-recorded"
+      }
+    ],
+    "capture_input_sha256": "8ae80d7ffb00ea143fd66966179eefb8b335fdbf019ce8b380fd31bd9ff13a80",
+    "bundle_artifact_sha256": null,
+    "note": "Capture enumerated production client module graph without writing dist; emitted bundle bytes/hash and exact deployed source archive remain unbound."
+  },
+  "local_toolchain_observation": {
+    "date": "2026-12-05",
+    "node_version": "v26.8.2",
+    "zig_version": "0.16.0",
+    "zig_executable_sha256": "71cc3995a7586753ebf82c66dfb8bef43df446517550678781834586a960f8c9",
+    "go_version": "go version go1.26.2 darwin/arm64",
+    "go_executable_sha256": "912f19a1a95ffe44a9e349d8283c74eb1d2eace37aad3ca6ef7b9ae321eb709f",
+    "go_patents_sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+    "go_license_sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+    "go_wasm_exec_js_sha256": "0c949f4996f9a89698e4b5c586de32249c3b69b7baadb64d220073cc04acba14",
+    "ftx_relink": {
+      "codec_sha256": "286131fd168c7beb09c47c0e432de193ca2f9f5653b810b243948c25588b963e",
+      "target": "wasm32-wasi",
+      "linker": "zig wasm-ld / LLD 21.1.8",
+      "method": "Replayed the verbose compiler link command with --why-extract and -Map; stripped WASM matched the distributed reference byte for byte. Extracted inputs can contain sections discarded by linker garbage collection.",
+      "inputs": [
+        {
+          "name": "crt1-reactor.o",
+          "sha256": "a6a10f91cd395f50bd63fde724ed667ee4a5eed658e9dc991d78c851bfca6b61"
+        },
+        {
+          "name": "libc.a",
+          "sha256": "604e73a5492185cc98d1f29e7051560f0aa50ce152c86d8fcd1cbdc5930f762b"
+        },
+        {
+          "name": "libzigc.a",
+          "sha256": "19e570e086a7ea58d7e87029c19dac3bd312b63a6c3bb7eda3e7975032b51c3c"
+        },
+        {
+          "name": "bridge.o",
+          "sha256": "0aa9139f24a6dfdde72fe0be0c22a1c5a79b299b1018d0f979503042eba3e56d"
+        },
+        {
+          "name": "monitor.o",
+          "sha256": "dc93c29cf757271269f6288e82cb652c3a1baf719d136155c105f883e6723a83"
+        },
+        {
+          "name": "constants.o",
+          "sha256": "281e5cff5ab76c3ef94a32ba774d956c0fb64cf1b8daed61919316323b31a7f4"
+        },
+        {
+          "name": "crc.o",
+          "sha256": "00a2dca0ee335730696eabe2484302f5542eabb18b0e5a3144b307f8971cc56b"
+        },
+        {
+          "name": "decode.o",
+          "sha256": "d3bb346a21a113ee37deb2841946ee93420794273c36c5e0d9bfa07bf769d9ec"
+        },
+        {
+          "name": "encode.o",
+          "sha256": "d50f2dffe589d9cccd98f0b4554869118570ebd0f56a11bac743bfba98f00058"
+        },
+        {
+          "name": "ldpc.o",
+          "sha256": "7b0fa496395c15b3941a3d9268b78a5fda9ef608930a16bedd7f17997ab62f47"
+        },
+        {
+          "name": "message.o",
+          "sha256": "6632114935043b96196963a8a5af1f0530c8fd16fb523450d8e3a3b42a9268ff"
+        },
+        {
+          "name": "text.o",
+          "sha256": "2cead4e40a72f9be0751577f66a9973f6e27e8dcf0b14558f5832a11e077e932"
+        },
+        {
+          "name": "kiss_fft.o",
+          "sha256": "7391818fd4d04a835c1542fea11791af14a3855acfecc66f30cda623c6521b6f"
+        },
+        {
+          "name": "kiss_fftr.o",
+          "sha256": "e81eea8c3eafc2c40ba528861e6f83e68d743d0a2be911ab813d2761f296496d"
+        },
+        {
+          "name": "libcompiler_rt.a",
+          "sha256": "a0998cdd24336be67dc15b82979d2b536d4c6083f8acbe2dae2c0b5c5cf0f728"
+        }
+      ],
+      "archive_members": [
+        {
+          "archive": "libc.a",
+          "member": "erff.o",
+          "sha256": "b7867e6f85e47ba928e657e1e876b0a9e58094c986f026c6ebcd80c1bd01575f",
+          "symbol": "erff"
+        },
+        {
+          "archive": "libc.a",
+          "member": "scalbn.o",
+          "sha256": "94b0f13f7b4ab914d61248304c7a48ecf4ac219a7879c8ddeed60e97121bbfb3",
+          "symbol": "scalbn"
+        },
+        {
+          "archive": "libc.a",
+          "member": "fma.o",
+          "sha256": "1b5bee377c8242b283d77ec01a6b8d4189d0450bbbbb26516ee1a175b5b088c2",
+          "symbol": "fma"
+        },
+        {
+          "archive": "libzigc.a",
+          "member": "libzigc_zcu.o",
+          "sha256": "33acc41089b5feeba6a79e6bdaee51acaed233d297ed01806897031bf9824e20",
+          "symbol": "frexpl"
+        },
+        {
+          "archive": "libc.a",
+          "member": "fenv.o",
+          "sha256": "aa292b537933440013151d122ed1106257e5eb1af703170f2f144a3cab951739",
+          "symbol": "fegetround"
+        },
+        {
+          "archive": "libc.a",
+          "member": "scalbnl.o",
+          "sha256": "09034e650a5efd7407d2dd78eea79974cda94cbb528634b5fbbaa70e18d117d5",
+          "symbol": "scalbnl"
+        },
+        {
+          "archive": "libc.a",
+          "member": "fesetround.o",
+          "sha256": "2e06daada7ff519d4f2860793e7c9186db044517c74096d315408aa641eb263e",
+          "symbol": "fesetround"
+        },
+        {
+          "archive": "libc.a",
+          "member": "ilogbl.o",
+          "sha256": "1391242583d19a4ef511f5129221a385f7fb4cee7e7362fd1cc7fe8e13231668",
+          "symbol": "ilogbl"
+        },
+        {
+          "archive": "libc.a",
+          "member": "nextafterl.o",
+          "sha256": "ece25183f7e6ad97e4e24519760cb3a9d4aec16d2b35e8f494b92dea30c5ed2d",
+          "symbol": "nextafterl"
+        },
+        {
+          "archive": "libc.a",
+          "member": "fmal.o",
+          "sha256": "d3822031ddd6dfccca0c5b2dcdf45958c3340ef0a44edcc09aba5fbd5fb9b120",
+          "symbol": "fmal"
+        },
+        {
+          "archive": "libzigc.a",
+          "member": "libzigc_zcu.o",
+          "sha256": "33acc41089b5feeba6a79e6bdaee51acaed233d297ed01806897031bf9824e20",
+          "symbol": "strcmp"
+        },
+        {
+          "archive": "libc.a",
+          "member": "lroundf.o",
+          "sha256": "19bf7e3c09f9a6d11234b57eeb95e66875cc4246ebfe2948145c041ccfb88cc0",
+          "symbol": "lroundf"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__math_invalid.o",
+          "sha256": "e1257e09fca9ea5ee1303e177b7d064345c487f73388f11b782c1df4885fea4c",
+          "symbol": "__math_invalid"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__math_xflow.o",
+          "sha256": "b2daed64cfc1e4124d40e6727d4c72ffe0438f5d334e2666335748720915796c",
+          "symbol": "__math_xflow"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__math_oflow.o",
+          "sha256": "c4002e151c5ffa2dd0a27b5fc11976c0fac81ceb6b432355b2bf1dcf15a1b06c",
+          "symbol": "__math_oflow"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__math_uflow.o",
+          "sha256": "471f66f3f721d81f801d1254bc3f6ab48ca4488aca470036c6950f2446f8c9f8",
+          "symbol": "__math_uflow"
+        },
+        {
+          "archive": "libc.a",
+          "member": "pow.o",
+          "sha256": "81ae31f53608cb5a3787ca4eab306c2e6339ae76f156ddb98df374a9f5c6306f",
+          "symbol": "pow"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__stdio_close.o",
+          "sha256": "64e13b64cdca5c2e8971c4161bb3256d5bf54c499581591328a4a1c4ad423193",
+          "symbol": "__stdio_close"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__wasilibc_real.o",
+          "sha256": "e12f5b087d31b7928d8413140839ae4894f79549c6a826433d013f136a18ad0a",
+          "symbol": "__wasi_fd_write"
+        },
+        {
+          "archive": "libc.a",
+          "member": "writev.o",
+          "sha256": "b8f6c0d86f2005e84f8a0cbce5897b389573dd784ea8c7603bbab6678c9c7e1c",
+          "symbol": "writev"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__stdio_write.o",
+          "sha256": "765fe9fb3733c0a1209d7f3802d739eca042eaffed634443b4a23ad6a608e057",
+          "symbol": "__stdio_write"
+        },
+        {
+          "archive": "libc.a",
+          "member": "lseek.o",
+          "sha256": "bb5a95bd4514d78680f82840fa39417e97cc0cc38077d42b5150bd743bae0102",
+          "symbol": "__lseek"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__stdio_seek.o",
+          "sha256": "1dd69a70fe627a79109ad8908646b698a95c415322ab8bc57cc1b6900d6f8cd2",
+          "symbol": "__stdio_seek"
+        },
+        {
+          "archive": "libc.a",
+          "member": "ofl.o",
+          "sha256": "2efa3eb1303e556b7a3f897cbd712de4d9ad08228ef07e3f4cc5f476f5c593af",
+          "symbol": "__ofl_lock"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__stdio_exit.o",
+          "sha256": "c766e33a98723537111906300f5b2cd9385c8017bf4f55ef7ae2c264488a2a6f",
+          "symbol": "__stdio_exit_needed"
+        },
+        {
+          "archive": "libc.a",
+          "member": "__towrite.o",
+          "sha256": "43d7f9c3bc7c7eb47f4d5a0b50df96f2a58a9c36490060413a455727df1ba39b",
+          "symbol": "__towrite"
+        },
+        {
+          "archive": "libc.a",
+          "member": "fwrite.o",
+          "sha256": "7832d79cbfef6429304752cbe19b1a3d32dcedaee02b939bc59414e2a11b2085",
+          "symbol": "fwrite"
+        },
+        {
+          "archive": "libc.a",
+          "member": "_Exit.o",
+          "sha256": "feebcd6f4e4dd918b16661c7bcb84858370832dbae0224f3c852d685c5a9fcca",
+          "symbol": "_Exit"
+        },
+        {
+          "archive": "libc.a",
+          "member": "exit.o",
+          "sha256": "51b2c33e8e85f36c265f9ddebabc6ef122f01eceb75e7bd09dc23af8ab2ddc21",
+          "symbol": "exit"
+        },
+        {
+          "archive": "libcompiler_rt.a",
+          "member": "libcompiler_rt_zcu.o",
+          "sha256": "a263f8254b7d7a386688c8353c2872b512d768b0303dfafd02e6687f9a00e7de",
+          "symbol": "__subtf3"
+        }
+      ]
+    }
+  },
+  "owner_rights_declaration": {
+    "recorded_on": "2026-12-05",
+    "statement": "The owner states they are the sole rights holder to their own contributions in FT-991A WebDeck and Yaesu-FT991a.",
+    "license_decision": "GPL-3.0-only reuse, as previously selected by the owner.",
+    "scope": [
+      "owner-authored contributions to FT-991A WebDeck",
+      "owner-authored contributions to Yaesu-FT991a"
+    ],
+    "excludes": [
+      "third-party libraries",
+      "third-party media and assets",
+      "contributions by other authors"
+    ],
+    "evidence": "docs/legal/decision.md#lc09-owner-declaration-2026-12-05"
+  },
+  "verified_delivery_receipt": {
+    "version": "1.0.0-dev.173",
+    "manifest": "Historical dev.173 manifest is not included in this candidate.",
+    "delivery_sha256": "8157da6ed65cbbc56d960179ea1e232682c3b125810bc7744d96390e41a3191b",
+    "source_archive_sha256": "c3750c510a9f84659d22929aea045778e05524af2b7a87175ed9cd57fb8695d6",
+    "source_file_count": 431,
+    "delivery_file_count": 191,
+    "verification": "Historical dev.173 receipt; it does not bind or verify this candidate."
+  },
+  "app_icon_rights": {
+    "source": "static/icons/webdeck.svg",
+    "project_license": "GPL-3.0-only",
+    "variants": [
+      "static/icons/webdeck-192.png",
+      "static/icons/webdeck-512.png"
+    ]
+  }
+}

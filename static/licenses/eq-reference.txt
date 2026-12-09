@@ -1,0 +1,5 @@
+EQ speech reference: Free Spoken Digit Dataset v1.0.10, Jackson.
+Source: https://github.com/Jakobovski/free-spoken-digit-dataset/tree/v1.0.10/recordings
+Files: 1_jackson_0.wav through 5_jackson_0.wav. Five original recordings joined
+with short pauses. This adaptation is licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/

@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "status": "partial-local-not-release-approval",
+  "project_license": "GPL-3.0-only",
+  "source_revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+  "entries": [
+    {
+      "id": "legacy:aprs/afsk.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/aprs/afsk.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "7b897f5f51bade1b998d76954a770728c589b123f8af5ae197a6088f87a3fe1e"
+      },
+      "destination": "core/aprs/afsk.go",
+      "destination_sha256": "2998013da8c641d737a61d669dfb158f5c07cd9e9131377dd1e8455ce59183a5",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:aprs/ax25.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/aprs/ax25.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "8f3f30473816d50a7420ee66f2f74a10f0dcc6977b74b34b46618d36e6f08403"
+      },
+      "destination": "core/aprs/ax25.go",
+      "destination_sha256": "076ff1f939197cc6a96cd7fb9f59ba1f8898c89a1d9742e43fd7ad04abd1983e",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:aprs/hdlc.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/aprs/hdlc.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "ba187e3ea7850b381e13ed47c57149cd06bdd44d9a55be312b500ddfc5cd03ab"
+      },
+      "destination": "core/aprs/hdlc.go",
+      "destination_sha256": "d318af78dc5ccfe684852c87c69e2f1a366b13a4a32b0fb287cdb4798b1f617b",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:aprs/encode.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/aprs/encode.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "4fe6d7cadb0ccccbee677b3f36d38c01ecbcabfd075794b043ad8f4cf159996b"
+      },
+      "destination": "core/aprs/encode.go",
+      "destination_sha256": "d8d1230903bc37bebd55e61d30bf514c4a4560f68af4cea093347a7af6824272",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:aprs/parse.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/aprs/parse.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "7e7ca0ef81a40735bdbe4dd7c72d731b5d4d6609ca19d55c9d9f2423d64df6a8"
+      },
+      "destination": "core/aprs/parse.go",
+      "destination_sha256": "62f58d783dbea31b03ca856f45b2133f58ca457dc29f95246e25ebb4c6d829d4",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:aprs/codec_test.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/aprs/codec_test.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "11b91018ec7c493fb36f07525c9acb514662cd481cd74f89b5e49ee8e3c0c50f"
+      },
+      "destination": "core/aprs/codec_test.go",
+      "destination_sha256": "f9235f95fa579da847045589e06f19042c82390fd74b5dfb4a491eeb7324bfb0",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:cw/decode.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/cw/decode.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "e2e21f19b6131054f5e510ff3cd104a6f7acfc8b32d6c6f8a8e2b48ef4a6790e"
+      },
+      "destination": "core/cw/decode.go",
+      "destination_sha256": "0db6991434a21b69503d3118fcee9d4e5f7936874ffaeabf106c379f6f50429c",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json",
+      "status": "historical-dev80-base-with-later-cw-repairs",
+      "historical_mapping": {
+        "baseline_build": "1.0.0-dev.80",
+        "baseline_destination_sha256": "59a52da93d9ddb40c3c3cbdffceee6a5cf061c4061471011bb0d0a50f4d2e1ba",
+        "current_destination_sha256": "0db6991434a21b69503d3118fcee9d4e5f7936874ffaeabf106c379f6f50429c",
+        "current_derivation_basis": "Current target hash is recorded here; original source mapping is in core/PROVENANCE.json."
+      }
+    },
+    {
+      "id": "legacy:cw/morse.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/cw/morse.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "11780ad41f9a3fc4dd7d2f5b11637abc356f95eaa0f1e467e53e72155377da9f"
+      },
+      "destination": "core/cw/morse.go",
+      "destination_sha256": "af52ae53f18f344c09f69e019da8077976ebab74623a6c8a9793b25a8e6b7ad8",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:sstv/encode.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/sstv/encode.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "7da15d6bb78cfd4ffcd56a36706ace65b5f07bf8720d175a2a7a9444d5052034"
+      },
+      "destination": "core/sstv/encode.go",
+      "destination_sha256": "5f292c0071c84bda14192b17dfd88ffddb9b016b0c504d272d7141c1bc160e36",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:sstv/decode.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/sstv/decode.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "f860cf82b9e602e7da50cbc2fbb096d2b936066e0a4d27c82bd7aa9701bfaf3b"
+      },
+      "destination": "core/sstv/decode.go",
+      "destination_sha256": "c1bd1e97d596c93af741e3d869cc854f05ad262efbd5fa1b3f3e78d214a8a139",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "legacy:sstv/vis.go",
+      "kind": "source",
+      "source": {
+        "project": "Yaesu-FT991a",
+        "path": "shack/modem/sstv/vis.go",
+        "revision": "9ddfea66f66b7c6b05f95ed18093fa2404712419",
+        "sha256": "ba40ccc1728da7d3d39bf0561333b000ccd00ece090cfc1e8141bc573c590921"
+      },
+      "destination": "core/sstv/vis.go",
+      "destination_sha256": "fed4b60ecb8a757bd29c3d3c46a6bd923c6b4e85a385f24d29407ed9dd178d04",
+      "license": "GPL-3.0-only",
+      "grant": "owner-approved-reuse",
+      "evidence": "core/PROVENANCE.json"
+    },
+    {
+      "id": "ui:src/tokens/colors.css",
+      "kind": "source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/tokens/colors.css",
+        "sha256": "64c7366d7424e1703be855a31d11eef361a1e4b847938fbfbe6ea7161a38d2c2"
+      },
+      "destination": "src/tokens/colors.css",
+      "destination_sha256": "c039e03ece072324e2505a9dcdf6a129b6cd62c439e904f5b9162ced6628dc4c",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json"
+    },
+    {
+      "id": "ui:src/tokens/typography.css",
+      "kind": "source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/tokens/typography.css",
+        "sha256": "f722bffa320d60ed577d472669baa4c82d17775bafbe167eb2009b06ac6b83ea"
+      },
+      "destination": "src/tokens/typography.css",
+      "destination_sha256": "f722bffa320d60ed577d472669baa4c82d17775bafbe167eb2009b06ac6b83ea",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json"
+    },
+    {
+      "id": "ui:src/tokens/spacing.css",
+      "kind": "source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/tokens/spacing.css",
+        "sha256": "a036bbb3fbf8d05636ecae6d3183836343fa63181c189973ce36c9cb2540ebf4"
+      },
+      "destination": "src/tokens/spacing.css",
+      "destination_sha256": "a036bbb3fbf8d05636ecae6d3183836343fa63181c189973ce36c9cb2540ebf4",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json"
+    },
+    {
+      "id": "ui:src/tokens/effects.css",
+      "kind": "source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/tokens/effects.css",
+        "sha256": "84ec551e8f7651161b1687edce1fdb89f97aac43703a347ba619fd2f9bd3f010"
+      },
+      "destination": "src/tokens/effects.css",
+      "destination_sha256": "84ec551e8f7651161b1687edce1fdb89f97aac43703a347ba619fd2f9bd3f010",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json"
+    },
+    {
+      "id": "ui:src/tokens/base.css",
+      "kind": "source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/tokens/base.css",
+        "sha256": "c9e6da6ed1a222301891335a77aea51e0c2142f619e95077333fafa2545730eb"
+      },
+      "destination": "src/tokens/base.css",
+      "destination_sha256": "c9e6da6ed1a222301891335a77aea51e0c2142f619e95077333fafa2545730eb",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json"
+    },
+    {
+      "id": "ui-view:SettingsView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/SettingsView.svelte",
+        "sha256": "2feb1fb875f2172daeffb0b9780e171948815cce102d91c8b3eb2d5f5362e276"
+      },
+      "destination": "src/lib/ui/SettingsSections.svelte",
+      "destination_sha256": "6c6a57eda0b6891dbde2676a17c3f89fd468b4b1e57c91c20ec9ae8a0a762af8",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:EXEditor.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/EXEditor.svelte",
+        "sha256": "400397c31db9b020384f69216d7e2cd5831c8c701f01625ea8e35b5ad992bcfa"
+      },
+      "destination": "src/lib/ui/SettingsEXEditor.svelte",
+      "destination_sha256": "0056d7a7f892b45bbf8f0221da91ddc41a387b2fee92f59f31b73de692642dbb",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:MemoryView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/MemoryView.svelte",
+        "sha256": "6aee72c2126f9e0dc225b7a00ec2851f58288a64a79057328cef4f72950e731d"
+      },
+      "destination": "src/lib/ui/MemoryPanel.svelte",
+      "destination_sha256": "7760e9be0c7c0382d7babf9e9d936eaeaaa8ae290444d43e7a938692f6446324",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:Card.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/ui/Card.svelte",
+        "sha256": "f75b8eff152d966e6b10788481c1e6776c22e6a7e2b1dc2fb4fbe1542036bd1a"
+      },
+      "destination": "src/lib/ui/SettingsCard.svelte",
+      "destination_sha256": "becb3d40688dc0b735a90071f93824fbce0d052741750e161a365c2a47bac96f",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:Button.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/ui/Button.svelte",
+        "sha256": "c292233257bc5991d4749cdda1cf53067e8f4a6bbf7e2a6d3a1f4afd7620ed8b"
+      },
+      "destination": "src/lib/ui/SettingsButton.svelte",
+      "destination_sha256": "5aab2f4152f363c981a44e94debbc22ad58e6fe82e7ea15f45125b1b31259dde",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:Icon.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/ui/Icon.svelte",
+        "sha256": "2611bf536af4af2767c3280d28a6b6b2236065bf20a8d02c9bb2ac49b334a839"
+      },
+      "destination": "src/lib/ui/Icon.svelte",
+      "destination_sha256": "aaf4edf8039cf0c39fe06419e5a2c69330d709594c16a96066c08ad3c2b4b8ab",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:LogbookView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/LogbookView.svelte",
+        "sha256": "4febbbdd4819d33bd7d0ebf9a2415d86508723f5b562e55702a86b7cac606069"
+      },
+      "destination": "src/lib/ui/LegacyLogbook.svelte",
+      "destination_sha256": "608534c4faf304753ab6a99f65ea9ad3e5e7e2c63e70ac698cba9e960f50e961",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:ScanView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/ScanView.svelte",
+        "sha256": "b30fca263aa5b3f3928accdb98161c50fbe7aab5c5c9a5612b0c83d727851df2"
+      },
+      "destination": "src/lib/ui/LegacyScan.svelte",
+      "destination_sha256": "d6410883b4e3a2cffbace83b92d8b331e9f30c591c35ab08ea0837dc67e57928",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:MeasureView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/MeasureView.svelte",
+        "sha256": "e162092887a7fb5f362d5874e20b464537d8dbd8529ba1623a737f5f61c8dd04"
+      },
+      "destination": "src/lib/ui/LegacyMeasurements.svelte",
+      "destination_sha256": "2868cd6b632cc9522bb0bbee6bc12b98d5e67b04077ffd10c0b9b1c938b36fb7",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:DigitalView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/DigitalView.svelte",
+        "sha256": "528c1c418af8fc5925645d761b99a5f41c9889ea2135c5b656c77a75ee4649e4"
+      },
+      "destination": "src/lib/ui/LegacyDigital.svelte",
+      "destination_sha256": "62fb4b4d6fb646944c5dc8a1fb85be8211ceb4dd8d26ed9b37e029b18ebd3f72",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:AprsView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/AprsView.svelte",
+        "sha256": "e222fcc95b0394650bcc2ea0495c90c847d98350c3dcbbbfdab69fcf60790a80"
+      },
+      "destination": "src/lib/ui/LegacyAprs.svelte",
+      "destination_sha256": "811d8a45997216fcbadebbe50e56a59b389e84c408d9f634bde6db8c1ed55f29",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ui-view:SystemView.svelte",
+      "kind": "legacy-source",
+      "source": {
+        "project": "FT-991A WebControl",
+        "path": "panel/src/lib/views/SystemView.svelte",
+        "sha256": "ddf43971cb239250772b3e6024ad21d85c5ed761f975b59e043020e0639e81b2"
+      },
+      "destination": "src/lib/ui/LegacySystem.svelte",
+      "destination_sha256": "49420e00c86c4ebc9c3497ab907951456ae705f673e83ed4492b50aa8b4979f7",
+      "license": "GPL-3.0-only",
+      "grant": "GPL-3.0-only declared in UI-PROVENANCE",
+      "evidence": "src/lib/shell/UI-PROVENANCE.json",
+      "status": "mapped-in-dev.173",
+      "verified_build": "1.0.0-dev.173"
+    },
+    {
+      "id": "ftx-output:codec.js",
+      "kind": "source",
+      "source": {
+        "project": "FT-991A WebDeck",
+        "path": "static/ftx/codec.js",
+        "sha256": "c157919ba1d178542075a980493253ce659182aad7a0df0fac62856734b5c0e5"
+      },
+      "destination": "static/ftx/codec.js",
+      "destination_sha256": "c157919ba1d178542075a980493253ce659182aad7a0df0fac62856734b5c0e5",
+      "license": "GPL-3.0-only",
+      "grant": "Owner rights declaration covers own project code; GPL-3.0-only source header retained.",
+      "evidence": "vendor/ftx/PROVENANCE.md",
+      "status": "direct-source-is-the-served-loader"
+    },
+    {
+      "id": "ftx-output:codec.wasm",
+      "kind": "generated-output",
+      "source": {
+        "project": "built from vendor/ftx by scripts/build-ftx.py",
+        "path": "vendor/ftx/PROVENANCE.md",
+        "sha256": null
+      },
+      "destination": "static/ftx/codec.wasm",
+      "destination_sha256": "f95a566de0b7331b5f8b84fbb24a4847c705d19180c8b1687c3dbf95b0005d56",
+      "license": "GPL-3.0-only project bridge; vendored source licenses MIT and BSD-3-Clause",
+      "grant": "mixed; source file attribution incomplete in this register",
+      "evidence": "vendor/ftx/PROVENANCE.md",
+      "status": "source-mapped-and-rebuilt-for-dev.229; transitive Zig/WASI SDK obligations open",
+      "license_mapping": {
+        "ft8_lib": "MIT",
+        "KISS FFT": "BSD-3-Clause",
+        "bridge and loader": "GPL-3.0-only",
+        "evidence": "vendor/ftx/PROVENANCE.md and static/licenses/"
+      }
+    },
+    {
+      "id": "atlas:ft991a-controls.webp",
+      "kind": "photograph",
+      "destination": "static/radio-atlas/ft991a-controls.webp",
+      "destination_sha256": "f295b08ae77934d416c536e3ec9ad4c26ae139bdab633f9b75dd7609e1193301",
+      "license": "CC-BY-2.0",
+      "source": "https://live.staticflickr.com/65535/51442984613_b36b505c86_b.jpg",
+      "evidence": "src/lib/ui/atlas-photos.ts",
+      "terms": "https://creativecommons.org/licenses/by/2.0/",
+      "status": "source-byte-hash-confirmed-and-target-pixel-match",
+      "source_sha256": "833798e065866a1bb5e1f35599599231375d29771a6986916aff85d329b0af1c",
+      "source_evidence": "https://live.staticflickr.com/65535/51442984613_b36b505c86_b.jpg"
+    },
+    {
+      "id": "atlas:ft991a-rear.webp",
+      "kind": "photograph",
+      "destination": "static/radio-atlas/ft991a-rear.webp",
+      "destination_sha256": "2b9931842173223b3eef485fcc21dfeb0e1a66095286be664c04b10d584275a2",
+      "license": "GPL-3.0-only",
+      "source": "https://raw.githubusercontent.com/rfrht/Voicemeeter-FT-991A/1b774b668fbdef73c66a705f90802522d3feb299/images/ft-991-a-picture-wired.jpg",
+      "evidence": "src/lib/ui/atlas-photos.ts",
+      "terms": "LICENSE",
+      "status": "source-byte-hash-confirmed-and-target-pixel-match",
+      "source_sha256": "c7684ec3c6010ea67343af083c276903736932eaec3f1895237e68ed1966f87f",
+      "source_evidence": "https://raw.githubusercontent.com/rfrht/Voicemeeter-FT-991A/1b774b668fbdef73c66a705f90802522d3feb299/images/ft-991-a-picture-wired.jpg"
+    },
+    {
+      "id": "atlas:ft991a-screen.webp",
+      "kind": "photograph",
+      "destination": "static/radio-atlas/ft991a-screen.webp",
+      "destination_sha256": "a61d2cfad0ba343d658acd71fd5c729d81854dcabf1654c8b5dec27a8834067e",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/M0OAI/FT991A-Waterfall-Envy/c22fe6eee6cb9000331084ab5cba9b0c8268d4c2/docs/images/photo_waterfall_131.jpg",
+      "evidence": "src/lib/ui/atlas-photos.ts",
+      "terms": "static/licenses/ft991a-waterfall-envy.txt",
+      "status": "source-byte-hash-confirmed-and-target-pixel-match",
+      "source_sha256": "ab27bf2ab3f13ca7ff1530127ba5d9dfea700b15b6bfbd3a871aacadb1e4cbdd",
+      "source_evidence": "https://raw.githubusercontent.com/M0OAI/FT991A-Waterfall-Envy/c22fe6eee6cb9000331084ab5cba9b0c8268d4c2/docs/images/photo_waterfall_131.jpg"
+    },
+    {
+      "id": "project-rights",
+      "kind": "project-source",
+      "license": "GPL-3.0-only",
+      "evidence": "docs/legal/decision.md#lc09-owner-declaration-2026-12-05",
+      "status": "owner-declared-rights-for-own-contributions; external libraries and media excluded",
+      "grant": "Owner declaration: sole rights holder to own contributions in FT-991A WebDeck and Yaesu-FT991a; project reuse remains GPL-3.0-only",
+      "scope": [
+        "owner-authored contributions in FT-991A WebDeck",
+        "owner-authored contributions in Yaesu-FT991a"
+      ],
+      "excludes": [
+        "third-party libraries",
+        "third-party media and assets",
+        "contributions by other authors"
+      ]
+    },
+    {
+      "id": "node-runtime",
+      "kind": "build-dependency",
+      "license": "varies by package",
+      "evidence": "package.json; pnpm-lock.yaml; scripts/package-source.py",
+      "status": "exact deployed runtime closure and license review pending"
+    },
+    {
+      "id": "eq-audio:reference-jackson",
+      "kind": "generated-asset",
+      "source": {
+        "project": "Free Spoken Digit Dataset",
+        "path": "https://github.com/Jakobovski/free-spoken-digit-dataset/tree/v1.0.10/recordings",
+        "revision": "v1.0.10",
+        "license": "CC-BY-SA-4.0",
+        "files": [
+          {
+            "path": "1_jackson_0.wav",
+            "sha256": "b3739400f793620875bb7849bfd8629dc6b2966ed6bda8276aa14178a612f13a"
+          },
+          {
+            "path": "2_jackson_0.wav",
+            "sha256": "214bac0c813b584410e3cb8cace2673d256b3fd735810bd516b2bfd0c2298620"
+          },
+          {
+            "path": "3_jackson_0.wav",
+            "sha256": "5152a17feb7dba43cfabdb4284262004da3038d5c02a6a5282e851b7ad2bb2e2"
+          },
+          {
+            "path": "4_jackson_0.wav",
+            "sha256": "e0febd48e7cf7cfdca949d0d07769e0fc708fb2e8e7648691fa7e6ed7a5b1ded"
+          },
+          {
+            "path": "5_jackson_0.wav",
+            "sha256": "070af5213084191c4de1156125bb792c28cea2728798043283e3def0dadd55b4"
+          }
+        ]
+      },
+      "destination": "static/audio/eq-reference.wav",
+      "destination_sha256": "247c48ef1b76c2d0825c2b320a3232a29a651d2d62d3f7269bffaacc24973102",
+      "license": "CC-BY-SA-4.0",
+      "grant": "CC-BY-SA-4.0 terms preserved in static/licenses/eq-reference.txt",
+      "status": "source-and-output-bytes-reproduced-in-dev.173"
+    },
+    {
+      "id": "app-icon:webdeck-991a",
+      "kind": "project-asset",
+      "source": {
+        "project": "FT-991A WebDeck",
+        "path": "static/icons/webdeck.svg",
+        "sha256": "3da2ef55bf859a30fc7dccdff25327d403a2e8609027a1e633d9e8f0d934d74f"
+      },
+      "destinations": [
+        {
+          "path": "static/icons/webdeck-192.png",
+          "sha256": "2f8e1dca175716b1d5f74af265335f7250db385855e365d1dc171b14f820d57f",
+          "dimensions": "192x192"
+        },
+        {
+          "path": "static/icons/webdeck-512.png",
+          "sha256": "fb41d6ec5fe090ecfe7b2893bd5da36f7989f5c220f9ca55b42e69db70de0697",
+          "dimensions": "512x512"
+        }
+      ],
+      "license": "GPL-3.0-only",
+      "evidence": "static/icons/webdeck.svg",
+      "status": "project artwork; PNG variants rasterized from the SVG",
+      "grant": "GPL-3.0-only"
+    }
+  ],
+  "policy": {
+    "unresolved_or_incomplete": "must not be treated as granted; block distribution of affected component",
+    "wasm": "does not change source license obligations",
+    "runtime_closure_ref": "runtime-closure.json"
+  }
+}

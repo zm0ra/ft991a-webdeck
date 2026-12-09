@@ -1,0 +1,149 @@
+{
+  "recorded_on": "2026-11-30",
+  "design_source": "FT-991A WebControl",
+  "license": "GPL-3.0-only",
+  "assets": [
+    {
+      "source": "FT-991A WebControl: panel/src/tokens/colors.css",
+      "target": "src/tokens/colors.css",
+      "source_sha256": "64c7366d7424e1703be855a31d11eef361a1e4b847938fbfbe6ea7161a38d2c2",
+      "license": "GPL-3.0-only",
+      "adjustment": "ASCII hyphens in comments"
+    },
+    {
+      "source": "FT-991A WebControl: panel/src/tokens/typography.css",
+      "target": "src/tokens/typography.css",
+      "source_sha256": "f722bffa320d60ed577d472669baa4c82d17775bafbe167eb2009b06ac6b83ea",
+      "license": "GPL-3.0-only",
+      "adjustment": "ASCII hyphens in comments"
+    },
+    {
+      "source": "FT-991A WebControl: panel/src/tokens/spacing.css",
+      "target": "src/tokens/spacing.css",
+      "source_sha256": "a036bbb3fbf8d05636ecae6d3183836343fa63181c189973ce36c9cb2540ebf4",
+      "license": "GPL-3.0-only",
+      "adjustment": "ASCII hyphens in comments"
+    },
+    {
+      "source": "FT-991A WebControl: panel/src/tokens/effects.css",
+      "target": "src/tokens/effects.css",
+      "source_sha256": "84ec551e8f7651161b1687edce1fdb89f97aac43703a347ba619fd2f9bd3f010",
+      "license": "GPL-3.0-only",
+      "adjustment": "ASCII hyphens in comments"
+    },
+    {
+      "source": "FT-991A WebControl: panel/src/tokens/base.css",
+      "target": "src/tokens/base.css",
+      "source_sha256": "c9e6da6ed1a222301891335a77aea51e0c2142f619e95077333fafa2545730eb",
+      "license": "GPL-3.0-only",
+      "adjustment": "ASCII hyphens in comments"
+    }
+  ],
+  "adaptations": [
+    "No legacy backend, store or WebSocket imported",
+    "Disconnected readings remain unknown; no TX admission changed",
+    "Browser-only connection and audio roles replace server controls",
+    "Fonts are served locally under their original OFL-1.1 licenses"
+  ],
+  "view_restoration": {
+    "recorded_on": "2026-11-30",
+    "reason": "Owner requires original operator views; atlas is separate help.",
+    "sources": [
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/SettingsView.svelte",
+        "sha256": "2feb1fb875f2172daeffb0b9780e171948815cce102d91c8b3eb2d5f5362e276",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/EXEditor.svelte",
+        "sha256": "400397c31db9b020384f69216d7e2cd5831c8c701f01625ea8e35b5ad992bcfa",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/MemoryView.svelte",
+        "sha256": "6aee72c2126f9e0dc225b7a00ec2851f58288a64a79057328cef4f72950e731d",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/ui/Card.svelte",
+        "sha256": "f75b8eff152d966e6b10788481c1e6776c22e6a7e2b1dc2fb4fbe1542036bd1a",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/ui/Button.svelte",
+        "sha256": "c292233257bc5991d4749cdda1cf53067e8f4a6bbf7e2a6d3a1f4afd7620ed8b",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/ui/Icon.svelte",
+        "sha256": "2611bf536af4af2767c3280d28a6b6b2236065bf20a8d02c9bb2ac49b334a839",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/LogbookView.svelte",
+        "sha256": "4febbbdd4819d33bd7d0ebf9a2415d86508723f5b562e55702a86b7cac606069",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/ScanView.svelte",
+        "sha256": "b30fca263aa5b3f3928accdb98161c50fbe7aab5c5c9a5612b0c83d727851df2",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/MeasureView.svelte",
+        "sha256": "e162092887a7fb5f362d5874e20b464537d8dbd8529ba1623a737f5f61c8dd04",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/DigitalView.svelte",
+        "sha256": "528c1c418af8fc5925645d761b99a5f41c9889ea2135c5b656c77a75ee4649e4",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/AprsView.svelte",
+        "sha256": "e222fcc95b0394650bcc2ea0495c90c847d98350c3dcbbbfdab69fcf60790a80",
+        "license": "GPL-3.0-only"
+      },
+      {
+        "source": "FT-991A WebControl: panel/src/lib/views/SystemView.svelte",
+        "sha256": "ddf43971cb239250772b3e6024ad21d85c5ed761f975b59e043020e0639e81b2",
+        "license": "GPL-3.0-only"
+      }
+    ],
+    "glyphs": {
+      "source": "lucide npm0.475.0",
+      "license": "ISC with included Feather copyright attribution",
+      "count": 78,
+      "license_path": "static/licenses/lucide.txt"
+    },
+    "scope": "Original layout, empty states, toolbars and styles with browser-local controller adapters. Disabled actions do not imply implemented backends or RF/audio acceptance.",
+    "adaptations": [
+      "Default Settings is original sidebar and EX table; atlas is optional help.",
+      "Web Serial connection preserved in System; audio shortcut opens original Settings Audio.",
+      "Original Logbook/Digital/APRS/Scan/Measurements/System empty-state layouts, no fabricated radio/QSO/decoder data.",
+      "Current memory reads and telemetry are browser-only; no legacy Store/WS/backend imported."
+    ]
+  },
+  "functional_restoration": {
+    "recorded_on": "2026-11-30",
+    "source_project": "FT-991A WebControl, GPLv3",
+    "paths": [
+      "shack/cat/codec.go",
+      "shack/cat/controls.go",
+      "shack/cat/rxdsp.go",
+      "shack/cat/memory.go",
+      "shack/radio/serial.go"
+    ],
+    "manual_corrections": [
+      "CAT1711-D BP00 uses three digits, CO00 four digits",
+      "Read EX P2 is bounded raw data, not a Set payload; invalid one-item EX does not terminate CAT",
+      "FT991A receiver frequency ranges are disjoint; unsupported gaps rejected"
+    ],
+    "scope": [
+      "24 RX/settings controls with explicit readback",
+      "EX descriptions/factory metadata separate from observed values",
+      "Memory edit three fields with preserved protocol fields and VFO restore proof",
+      "Browser RX Web Audio only; no local or server audio daemon"
+    ]
+  }
+}

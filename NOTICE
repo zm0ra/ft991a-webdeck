@@ -1,0 +1,15 @@
+FT-991A WebDeck. Licensed under GPL version 3.
+
+The radio catalogue is derived from the project planning handoff, using authored descriptions and technical facts from Yaesu manuals. Manual illustrations are not included.
+
+Implementation transferred from FT-991A WebControl must retain its original copyright and provenance. Source and build information accompany each distributed browser build. Third-party notices are generated from the actual dependency closure before distribution.
+
+The console layout, color, typography, spacing and base style tokens are adapted from FT-991A WebControl (GPLv3), preserving its project attribution. UI provenance is recorded in src/lib/shell/UI-PROVENANCE.json. Inter and JetBrains Mono are redistributed unmodified under SIL OFL 1.1; their copyright notices, licenses and pinned upstream sources are in static/fonts/.
+
+Selected original-panel Lucide0.475.0 glyphs are redistributed unchanged. The package ISC license and Feather attribution are included in static/licenses/lucide.txt and served at /licenses/lucide.txt.
+
+FT station identification uses cty.dat by Jim Reisert AD1C and a flag mapping adapted from ft8mation, copyright 2026 SP1ZMO. Both are distributed under MIT. See /licenses/ft-dxcc.txt.
+
+
+FTX/FT4 and FT8 notices include the selected source and WASI SDK obligations; see /licenses/ftx-sdk-file-notices.txt.
+

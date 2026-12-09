@@ -1,0 +1,7 @@
+/* Visual foundation retained from the original FT-991A WebControl panel. */
+@import './fonts.css';
+@import './colors.css';
+@import './typography.css';
+@import './spacing.css';
+@import './effects.css';
+@import './base.css';

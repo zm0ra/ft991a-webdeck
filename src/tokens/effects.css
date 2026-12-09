@@ -1,0 +1,40 @@
+/* ===========================================================================
+   FT-991A WebControl - Effects: shadow, glow, motion
+   Flat-but-recessed look. Elevation comes from a 1px border + a subtle outer
+   shadow; active signal elements get a tight inner glow, never a drop shadow.
+   =========================================================================== */
+
+:root {
+  /* Shadows - restrained. Panels sit on a dark field, so shadow is faint. --- */
+  --shadow-panel: 0 1px 0 rgba(0, 0, 0, 0.4);
+  --shadow-raised: 0 6px 20px rgba(0, 0, 0, 0.45), 0 1px 0 rgba(255, 255, 255, 0.02) inset;
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.6);
+
+  /* Inset wells (fields, meter backgrounds) -------------------------------- */
+  --inset-well: inset 0 1px 2px rgba(0, 0, 0, 0.5);
+
+  /* Signal glows - applied to active accent elements ----------------------- */
+  --glow-rx: 0 0 0 1px rgba(52, 214, 196, 0.4), 0 0 12px rgba(52, 214, 196, 0.25);
+  --glow-ok: 0 0 0 1px rgba(62, 207, 142, 0.4), 0 0 12px rgba(62, 207, 142, 0.22);
+  --glow-danger: 0 0 0 1px rgba(255, 90, 90, 0.5), 0 0 16px rgba(255, 90, 90, 0.35);
+  --glow-focus: 0 0 0 2px var(--focus-ring);
+
+  /* Motion - 150-300ms, ease-out. Respect prefers-reduced-motion. ---------- */
+  --dur-fast: 120ms; /* @kind other */
+  --dur: 180ms; /* @kind other */
+  --dur-slow: 280ms; /* @kind other */
+  --ease: cubic-bezier(0.2, 0, 0.2, 1); /* @kind other */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+
+  /* Pulse cadence for TX ACTIVE / live indicators -------------------------- */
+  --pulse-dur: 1100ms; /* @kind other */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms; /* @kind other */
+    --dur: 0ms; /* @kind other */
+    --dur-slow: 0ms; /* @kind other */
+    --pulse-dur: 0ms; /* @kind other */
+  }
+}

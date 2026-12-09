@@ -1,0 +1,1078 @@
+{
+  "provenance": "Independent source fixture transcribed from the 2026-12-05 manual audit table. Source manifest docs/planning/2026-11-30-browser-alternative-v2/manual-source-manifests.json identifies official cached text extracts: OM2111A-KS-1 SHA-256 729e0dcf688ac294bf029fdfe472266d25ef9f4b33e514d635ca10fe756d6d44 (6,586 lines); CAT1711-D SHA-256 f4b35a6dc05fe47416106b4fe8cf54bb95a11a58f31fac8803d5d705df8b7de0 (229 lines); WIRES1712-C SHA-256 992a826f826801d7e820d606534f4848819a0a491f978f8e5f6c0270d41fbd36 (605 lines). Source citations are printed manual pages in manual_pages. The official PDFs were not visually verified; this fixture is a checked-in documentary oracle, not generated from ex-profile.ts or catalog.generated.json.",
+  "source_record": "docs/releases/1.0/results/audyt-2026-12-05-katalog.md",
+  "menu_count": 153,
+  "menus": [
+    {
+      "id": "EX001",
+      "name": "AGC FAST DELAY",
+      "range": "20 - 4000 (20msec/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX002",
+      "name": "AGC MID DELAY",
+      "range": "20 - 4000 (20msec/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX003",
+      "name": "AGC SLOW DELAY",
+      "range": "20 - 4000 (20msec/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX004",
+      "name": "HOME FUNCTION",
+      "range": "SCOPE/FUNCTION",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX005",
+      "name": "MY CALL INDICATION",
+      "range": "OFF - 5sec",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX006",
+      "name": "DISPLAY COLOR",
+      "range": "BLUE/GRAY/GREEN/ORANGE/PURPLE/RED/SKY BLUE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX007",
+      "name": "DIMMER LED",
+      "range": "1/2",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX008",
+      "name": "DIMMER TFT",
+      "range": "0 - 15",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX009",
+      "name": "BAR MTR PEAK HOLD",
+      "range": "OFF/0.5/1.0/2.0 (sec)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX010",
+      "name": "DVS RX OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX011",
+      "name": "DVS TX OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 128, CAT1711D w. 186"
+    },
+    {
+      "id": "EX012",
+      "name": "KEYER TYPE",
+      "range": "OFF/BUG/ELEKEY-A/ELEKEY-B/ELEKEY-Y/ACS",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX013",
+      "name": "KEYER DOT/DASH",
+      "range": "NOR/REV",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX014",
+      "name": "CW WEIGHT",
+      "range": "2.5 - 4.5",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX015",
+      "name": "BEACON INTERVAL",
+      "range": "OFF/1 - 240sec/270 - 690sec",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX016",
+      "name": "NUMBER STYLE",
+      "range": "1290/AUNO/AUNT/A2NO/A2NT/12NO/12NT",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX017",
+      "name": "CONTEST NUMBER",
+      "range": "0 - 9999",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 129, CAT1711D w. 186"
+    },
+    {
+      "id": "EX018",
+      "name": "CW MEMORY 1",
+      "range": "TEXT/MESSAGE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX019",
+      "name": "CW MEMORY 2",
+      "range": "TEXT/MESSAGE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX020",
+      "name": "CW MEMORY 3",
+      "range": "TEXT/MESSAGE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX021",
+      "name": "CW MEMORY 4",
+      "range": "TEXT/MESSAGE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX022",
+      "name": "CW MEMORY 5",
+      "range": "TEXT/MESSAGE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX023",
+      "name": "NB WIDTH",
+      "range": "1/3/10msec",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX024",
+      "name": "NB REJECTION",
+      "range": "10/30/50dB",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX025",
+      "name": "NB LEVEL",
+      "range": "0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX026",
+      "name": "BEEP LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX027",
+      "name": "TIME ZONE",
+      "range": "-12:00 - 0:00 - +14:00",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 130, CAT1711D w. 186"
+    },
+    {
+      "id": "EX028",
+      "name": "GPS/232C SELECT",
+      "range": "GPS1/GPS2/RS232C",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX029",
+      "name": "232C RATE",
+      "range": "4800/9600/19200/38400 (bps)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX030",
+      "name": "232C TOT",
+      "range": "10/100/1000/3000 (msec)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX031",
+      "name": "CAT RATE",
+      "range": "4800/9600/19200/38400 (bps)",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX032",
+      "name": "CAT TOT",
+      "range": "10/100/1000/3000 (msec)",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX033",
+      "name": "CAT RTS",
+      "range": "ENABLE/DISABLE",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX034",
+      "name": "MEM GROUP",
+      "range": "ENABLE/DISABLE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX035",
+      "name": "QUICK SPLIT FREQ",
+      "range": "-20 - 20kHz",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX036",
+      "name": "TX TOT",
+      "range": "OFF/1 - 30 (min)",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX037",
+      "name": "MIC SCAN",
+      "range": "ENABLE/DISABLE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX038",
+      "name": "MIC SCAN RESUME",
+      "range": "PAUSE/TIME",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 131, CAT1711D w. 186"
+    },
+    {
+      "id": "EX039",
+      "name": "REF FREQ ADJ",
+      "range": "-25 - 0 - 25",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX040",
+      "name": "CLAR MODE SELECT",
+      "range": "RX/TX/TRX",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX041",
+      "name": "AM LCUT FREQ",
+      "range": "OFF/100Hz - 1000Hz (50Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX042",
+      "name": "AM LCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 186"
+    },
+    {
+      "id": "EX043",
+      "name": "AM HCUT FREQ",
+      "range": "700Hz - 4000Hz (50Hz/step) / OFF",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX044",
+      "name": "AM HCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX045",
+      "name": "AM MIC SELECT",
+      "range": "MIC/REAR",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX046",
+      "name": "AM OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX047",
+      "name": "AM PTT SELECT",
+      "range": "DAKY/RTS/DTR",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX048",
+      "name": "AM PORT SELECT",
+      "range": "DATA/USB",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX049",
+      "name": "AM DATA GAIN",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 132, CAT1711D w. 190"
+    },
+    {
+      "id": "EX050",
+      "name": "CW LCUT FREQ",
+      "range": "OFF/100Hz - 1000Hz(50Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX051",
+      "name": "CW LCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX052",
+      "name": "CW HCUT FREQ",
+      "range": "700Hz - 4000Hz(50Hz/step) / OFF",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 125, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX053",
+      "name": "CW HCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX054",
+      "name": "CW OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX055",
+      "name": "CW AUTO MODE",
+      "range": "OFF/50M/ON",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX056",
+      "name": "CW BK-IN TYPE",
+      "range": "SEMI/FULL",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX057",
+      "name": "CW BK-IN DELAY",
+      "range": "30 - 3000 (msec)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX058",
+      "name": "CW WAVE SHAPE",
+      "range": "2/4 (msec)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX059",
+      "name": "CW FREQ DISPLAY",
+      "range": "DIRECT FREQ/PITCH OFFSE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 133, CAT1711D w. 190"
+    },
+    {
+      "id": "EX060",
+      "name": "PC KEYING",
+      "range": "OFF/DAKY/RTS/DTR",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX061",
+      "name": "QSK DELAY TIME",
+      "range": "15/20/25/30(msec)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX062",
+      "name": "DATA MODE",
+      "range": "PSK/OTHERS",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX063",
+      "name": "PSK TONE",
+      "range": "1000/1500/2000(Hz)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX064",
+      "name": "OTHER DISP (SSB)",
+      "range": "-3000 - 0 - 3000(10Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX065",
+      "name": "OTHER SHIFT (SSB)",
+      "range": "-3000 - 0 - 3000(10Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX066",
+      "name": "DATA LCUT FREQ",
+      "range": "OFF/100 - 1000(Hz)(50Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX067",
+      "name": "DATA LCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX068",
+      "name": "DATA HCUT FREQ",
+      "range": "700Hz - 4000Hz(50Hz/step)/OFF",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX069",
+      "name": "DATA HCUT SLOPE",
+      "range": "6dB/oct / 18dB/oc",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX070",
+      "name": "DATA IN SELECT",
+      "range": "REAR/MIC",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX071",
+      "name": "DATA PTT SELECT",
+      "range": "DAKY/RTS/DTR",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 134, CAT1711D w. 190"
+    },
+    {
+      "id": "EX072",
+      "name": "DATA PORT SELECT",
+      "range": "DATA/USB",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX073",
+      "name": "DATA OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX074",
+      "name": "FM MIC SELECT",
+      "range": "MIC/REAR",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX075",
+      "name": "FM OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX076",
+      "name": "FM PKT PTT SELECT",
+      "range": "DAKY/RTS/DTR",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX077",
+      "name": "FM PKT PORT SELECT",
+      "range": "DATA/USB",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX078",
+      "name": "FM PKT TX GAIN",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX079",
+      "name": "FM PKT MODE",
+      "range": "1200/9600",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX080",
+      "name": "RPT SHIFT 28MHz",
+      "range": "0 - 1000kHz (10kHz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX081",
+      "name": "RPT SHIFT 50MHz",
+      "range": "0 - 4000kHz (10kHz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX082",
+      "name": "RPT SHIFT 144MHz",
+      "range": "0 - 4000kHz (10kHz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX083",
+      "name": "RPT SHIFT 430MHz",
+      "range": "0 - 10000kHz (10kHz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 135, CAT1711D w. 190"
+    },
+    {
+      "id": "EX084",
+      "name": "ARS 144MHz",
+      "range": "OFF/ON",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX085",
+      "name": "ARS 430MHz",
+      "range": "OFF/ON",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX086",
+      "name": "DCS POLARITY",
+      "range": "Tn-Rn/Tn-Riv/Tiv-Rn/Tin-Riv",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX087",
+      "name": "RADIO ID",
+      "range": "Displays the unique transceiver ID (The ID is unique to each transceiver and cannot be changed.)",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190, GM1710B s. 6"
+    },
+    {
+      "id": "EX088",
+      "name": "GM DISPLY",
+      "range": "DISTANCE/STRENGTH",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190, GM1710B s. 7"
+    },
+    {
+      "id": "EX089",
+      "name": "DISTANCE",
+      "range": "km/mile",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190, GM1710B s. 8"
+    },
+    {
+      "id": "EX090",
+      "name": "AMS TX MODE",
+      "range": "AUTO/MANUAL/DN/VW/ANALOG",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX091",
+      "name": "STANDBY BEEP",
+      "range": "ON/OFF",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX092",
+      "name": "RTTY LCUT FREQ",
+      "range": "OFF/100Hz - 1000Hz (50Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX093",
+      "name": "RTTY LCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX094",
+      "name": "RTTY HCUT FREQ",
+      "range": "700Hz - 4000Hz (50Hz/step) / OFF",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 136, CAT1711D w. 190"
+    },
+    {
+      "id": "EX095",
+      "name": "RTTY HCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX096",
+      "name": "RTTY SHIFT PORT",
+      "range": "SHIFT/DTR/RTS",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX097",
+      "name": "RTTY POLARITY-RX",
+      "range": "NOR/REV",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX098",
+      "name": "RTTY POLARITY-TX",
+      "range": "NOR/REV",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX099",
+      "name": "RTTY OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX100",
+      "name": "RTTY SHIFT FREQ",
+      "range": "170/200/425/850 (Hz)",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX101",
+      "name": "RTTY MARK FREQ",
+      "range": "1275/2125 (Hz)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX102",
+      "name": "SSB LCUT FREQ",
+      "range": "OFF/100Hz - 1000Hz (50Hz/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX103",
+      "name": "SSB LCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 126, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX104",
+      "name": "SSB HCUT FREQ",
+      "range": "700Hz - 4000Hz (50Hz/step) / OFF",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX105",
+      "name": "SSB HCUT SLOPE",
+      "range": "6dB/oct / 18dB/oct",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX106",
+      "name": "SSB MIC SELECT",
+      "range": "MIC/REAR",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 137, CAT1711D w. 190"
+    },
+    {
+      "id": "EX107",
+      "name": "SSB OUT LEVEL",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX108",
+      "name": "SSB PTT SELECT",
+      "range": "DAKY/RTS/DTR",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX109",
+      "name": "SSB PORT SELECT",
+      "range": "DATA/USB",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX110",
+      "name": "SSB TX BPF",
+      "range": "100-3000/100-2900/200-2800/300-2700/400-2600",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX111",
+      "name": "APF WIDTH",
+      "range": "NARROW/MEDIUM/WIDE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX112",
+      "name": "CONTOUR LEVEL",
+      "range": "-40 - 0 - 20",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX113",
+      "name": "CONTOUR WIDTH",
+      "range": "1 - 11",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX114",
+      "name": "IF NOTCH WIDTH",
+      "range": "NARROW/WIDE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX115",
+      "name": "SCP DISPLAY MODE",
+      "range": "SPECTRUM/WATER FALL",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX116",
+      "name": "SCP SPAN FREQ",
+      "range": "50/100/200/500/1000 (kHz)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX117",
+      "name": "SPECTRUM COLOR",
+      "range": "BLUE/GRAY/GREEN/ORANGE/PURPLE/RED/SKY BLUE",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX118",
+      "name": "WATER FALL COLOR",
+      "range": "BLUE/GRAY/GREEN/ORANGE/PURPLE/RED/SKY BLUE/MULTI",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX119",
+      "name": "PRMTRC EQ1 FREQ",
+      "range": "OFF/100 - 700 (100/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 138, CAT1711D w. 190"
+    },
+    {
+      "id": "EX120",
+      "name": "PRMTRC EQ1 LEVEL",
+      "range": "-20 - 0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX121",
+      "name": "PRMTRC EQ1 BWTH",
+      "range": "1 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX122",
+      "name": "PRMTRC EQ2 FREQ",
+      "range": "OFF/700 - 1500 (100/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX123",
+      "name": "PRMTRC EQ2 LEVEL",
+      "range": "-20 - 0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX124",
+      "name": "PRMTRC EQ2 BWTH",
+      "range": "1 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 190"
+    },
+    {
+      "id": "EX125",
+      "name": "PRMTRC EQ3 FREQ",
+      "range": "OFF/1500 - 3200 (100/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX126",
+      "name": "PRMTRC EQ3 LEVEL",
+      "range": "-20 - 0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX127",
+      "name": "PRMTRC EQ3 BWTH",
+      "range": "1 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX128",
+      "name": "P-PRMTRC EQ1 FREQ",
+      "range": "OFF/100 - 700 (100/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX129",
+      "name": "P-PRMTRC EQ1 LEVEL",
+      "range": "-20 - 0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX130",
+      "name": "P-PRMTRC EQ1 BWTH",
+      "range": "1 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 139, CAT1711D w. 194"
+    },
+    {
+      "id": "EX131",
+      "name": "P-PRMTRC EQ2 FREQ",
+      "range": "OFF/700 - 1500 (100/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX132",
+      "name": "P-PRMTRC EQ2 LEVEL",
+      "range": "-20 - 0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX133",
+      "name": "P-PRMTRC EQ2 BWTH",
+      "range": "1 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX134",
+      "name": "P-PRMTRC EQ3 FREQ",
+      "range": "OFF/1500 - 3200 (100/step)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX135",
+      "name": "P-PRMTRC EQ3 LEVEL",
+      "range": "-20 - 0 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX136",
+      "name": "P-PRMTRC EQ3 BWTH",
+      "range": "1 - 10",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX137",
+      "name": "HF TX MAX POWER",
+      "range": "5 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX138",
+      "name": "50M TX MAX POWER",
+      "range": "5 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX139",
+      "name": "144M TX MAX POWER",
+      "range": "5 - 50",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX140",
+      "name": "430M TX MAX POWER",
+      "range": "5 - 50",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX141",
+      "name": "TUNER SELECT",
+      "range": "OFF/INTERNAL/EXTERNAL/ATAS/LAMP",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 140, CAT1711D w. 194"
+    },
+    {
+      "id": "EX142",
+      "name": "VOX SELECT",
+      "range": "MIC/DATA",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX143",
+      "name": "VOX GAIN",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX144",
+      "name": "VOX DELAY",
+      "range": "30 - 3000 (msec)",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX145",
+      "name": "ANTI VOX GAIN",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX146",
+      "name": "DATA VOX GAIN",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX147",
+      "name": "DATA VOX DELAY",
+      "range": "30 - 3000 (msec)",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX148",
+      "name": "ANTI DVOX GAIN",
+      "range": "0 - 100",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX149",
+      "name": "EMERGENCY FREQ TX",
+      "range": "DISABLE/ENABLE",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194"
+    },
+    {
+      "id": "EX150",
+      "name": "RPT/WIRES FREQ",
+      "range": "Select the operating frequency setting method when connecting to a local node",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194, WIRES1712C s. 13"
+    },
+    {
+      "id": "EX151",
+      "name": "PRESET FREQUENCY",
+      "range": "WIRES-X supplement table:144.00000..148.00000MHz; CAT wire00030000..47000000(8digits), mapping unresolved",
+      "access": "Menu: tylko odczyt",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 141, CAT1711D w. 194, WIRES1712C s. 13"
+    },
+    {
+      "id": "EX152",
+      "name": "SEARCH SETUP",
+      "range": "Sets the criteria to sort the FAVORITE list",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 142, CAT1711D w. 194, WIRES1712C s. 14"
+    },
+    {
+      "id": "EX153",
+      "name": "WIRES DG-ID",
+      "range": "AUTO/01 - 99",
+      "access": "Menu: odczyt i zapis",
+      "manual_pages": "OM2111A s. 127, OM2111A s. 142, CAT1711D w. 194, WIRES1712C s. 14"
+    }
+  ]
+}
